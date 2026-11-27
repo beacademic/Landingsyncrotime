@@ -9,6 +9,12 @@ import { Globe } from "lucide-react";
 import { UNIVERSITY_CONTENT, universityPath, type Locale } from "@/lib/universityPage";
 import { GUIDE_PATH, SCHEDULE_GUIDE } from "@/lib/scheduleGuide";
 
+const PRODUCT_LINE: Record<string, { tagline: string; by: string }> = {
+  es: { tagline: "Generador de horarios escolares y universitarios", by: "Un producto de" },
+  en: { tagline: "School and university timetable generator", by: "A product by" },
+  pt: { tagline: "Gerador de horários escolares e universitários", by: "Um produto da" },
+};
+
 interface LandingFooterProps {
   locale: string;
 }
@@ -16,6 +22,8 @@ interface LandingFooterProps {
 export function LandingFooter({ locale }: LandingFooterProps) {
   const t = useTranslations("landing.footer");
   const tNav = useTranslations("landing.nav");
+
+  const product = PRODUCT_LINE[locale] ?? PRODUCT_LINE.es;
 
   const languages = [
     { code: "es", label: "Español", flag: "🇪🇸" },
@@ -47,6 +55,17 @@ export function LandingFooter({ locale }: LandingFooterProps) {
             <p className="text-xs sm:text-sm text-[#6E6E73] dark:text-[#A1A1A6] max-w-md leading-relaxed" style={{ textWrap: "pretty" }}>
               {t("description")}
             </p>
+
+            {/* SyncroEdu es la oferta de BE Academic para colegios de Chile; solo en español. */}
+            {locale === "es" && (
+              <p className="text-xs sm:text-sm text-[#6E6E73] dark:text-[#A1A1A6] max-w-md leading-relaxed">
+                ¿Colegio en Chile? Para validar la regla 65/35 y las horas PIE, conoce{" "}
+                <a href="https://beacademics.com/syncroedu/" className="font-semibold text-[#0066CC] dark:text-[#52A6FF] underline underline-offset-2">
+                  SyncroEdu
+                </a>
+                .
+              </p>
+            )}
 
             <div className="pt-2 flex items-center gap-2">
               <Globe size={14} className="text-[#007AFF] dark:text-[#52A6FF]" />
@@ -155,7 +174,10 @@ export function LandingFooter({ locale }: LandingFooterProps) {
         <div className="mt-12 pt-8 border-t border-black/5 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8E8E93]">
           <p>© {new Date().getFullYear()} SyncroTime. {t("rights")}</p>
           <p className="text-[11px] text-[#8E8E93]">
-            Generador de Horarios Escolares y Universitarios • Motor de Optimización Algorítmica
+            {product.tagline} • {product.by}{" "}
+            <a href="https://beacademics.com/" className="underline underline-offset-2 hover:text-[#007AFF]">
+              BE Academic
+            </a>
           </p>
         </div>
       </div>
