@@ -88,7 +88,7 @@ export function LandingPricing({ locale }: LandingPricingProps) {
             {/* Top Recommended Tag */}
             <div className="absolute top-6 right-6">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold text-white bg-gradient-to-r from-[#007AFF] to-[#5856D6] shadow-[0_2px_10px_rgba(0,122,255,0.25)]">
-                PLAN COMPLETO
+                {t("planTag")}
               </span>
             </div>
 
@@ -97,7 +97,7 @@ export function LandingPricing({ locale }: LandingPricingProps) {
                 SyncroTime Pro
               </h3>
               <p className="text-xs text-[#515154] dark:text-[#A1A1A6]">
-                Todo lo que tu institución necesita para generar horarios sin fricción.
+                {t("planDesc")}
               </p>
             </div>
 

@@ -11,27 +11,27 @@ export function SchedulePreviewDemo() {
   const scheduleGrid = [
     {
       period: "08:00 - 09:30",
-      mon: { subject: "Matemáticas", teacher: "Prof. Ramírez", room: "Sala 101", color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
-      tue: { subject: "Lenguaje", teacher: "Prof. Vega", room: "Sala 101", color: "bg-[#5856D6]/10 text-[#5856D6] dark:text-[#8B5CF6] border-[#5856D6]/20" },
-      wed: { subject: "Historia", teacher: "Prof. Castillo", room: "Sala 101", color: "bg-[#FF9500]/10 text-[#A34F00] dark:text-[#FF9F0A] border-[#FF9500]/20" },
-      thu: { subject: "Ciencias", teacher: "Prof. Soto", room: "Lab Química", color: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20" },
-      fri: { subject: "Inglés", teacher: "Prof. Smith", room: "Sala 101", color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
+      mon: { subject: t("subjects.math"), teacher: "Prof. Ramírez", room: t("rooms.room"), color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
+      tue: { subject: t("subjects.language"), teacher: "Prof. Vega", room: t("rooms.room"), color: "bg-[#5856D6]/10 text-[#5856D6] dark:text-[#8B5CF6] border-[#5856D6]/20" },
+      wed: { subject: t("subjects.history"), teacher: "Prof. Castillo", room: t("rooms.room"), color: "bg-[#FF9500]/10 text-[#A34F00] dark:text-[#FF9F0A] border-[#FF9500]/20" },
+      thu: { subject: t("subjects.science"), teacher: "Prof. Soto", room: t("rooms.chem"), color: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20" },
+      fri: { subject: t("subjects.english"), teacher: "Prof. Smith", room: t("rooms.room"), color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
     },
     {
       period: "09:45 - 11:15",
-      mon: { subject: "Ciencias", teacher: "Prof. Soto", room: "Lab Química", color: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20" },
-      tue: { subject: "Matemáticas", teacher: "Prof. Ramírez", room: "Sala 101", color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
-      wed: { subject: "Educación Física", teacher: "Prof. Morales", room: "Gimnasio", color: "bg-[#FF2D55]/10 text-[#FF2D55] border-[#FF2D55]/20" },
-      thu: { subject: "Lenguaje", teacher: "Prof. Vega", room: "Sala 101", color: "bg-[#5856D6]/10 text-[#5856D6] dark:text-[#8B5CF6] border-[#5856D6]/20" },
-      fri: { subject: "Historia", teacher: "Prof. Castillo", room: "Sala 101", color: "bg-[#FF9500]/10 text-[#A34F00] dark:text-[#FF9F0A] border-[#FF9500]/20" },
+      mon: { subject: t("subjects.science"), teacher: "Prof. Soto", room: t("rooms.chem"), color: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20" },
+      tue: { subject: t("subjects.math"), teacher: "Prof. Ramírez", room: t("rooms.room"), color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
+      wed: { subject: t("subjects.pe"), teacher: "Prof. Morales", room: t("rooms.gym"), color: "bg-[#FF2D55]/10 text-[#FF2D55] border-[#FF2D55]/20" },
+      thu: { subject: t("subjects.language"), teacher: "Prof. Vega", room: t("rooms.room"), color: "bg-[#5856D6]/10 text-[#5856D6] dark:text-[#8B5CF6] border-[#5856D6]/20" },
+      fri: { subject: t("subjects.history"), teacher: "Prof. Castillo", room: t("rooms.room"), color: "bg-[#FF9500]/10 text-[#A34F00] dark:text-[#FF9F0A] border-[#FF9500]/20" },
     },
     {
       period: "11:30 - 13:00",
-      mon: { subject: "Artes Visuales", teacher: "Prof. Silva", room: "Taller Arte", color: "bg-[#AF52DE]/10 text-[#AF52DE] border-[#AF52DE]/20" },
-      tue: { subject: "Inglés", teacher: "Prof. Smith", room: "Sala 101", color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
-      wed: { subject: "Matemáticas", teacher: "Prof. Ramírez", room: "Sala 101", color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
-      thu: { subject: "Tecnología", teacher: "Prof. Herrera", room: "Lab Info", color: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20" },
-      fri: { subject: "Música", teacher: "Prof. Rivas", room: "Sala Música", color: "bg-[#5856D6]/10 text-[#5856D6] dark:text-[#8B5CF6] border-[#5856D6]/20" },
+      mon: { subject: t("subjects.arts"), teacher: "Prof. Silva", room: t("rooms.art"), color: "bg-[#AF52DE]/10 text-[#AF52DE] border-[#AF52DE]/20" },
+      tue: { subject: t("subjects.english"), teacher: "Prof. Smith", room: t("rooms.room"), color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
+      wed: { subject: t("subjects.math"), teacher: "Prof. Ramírez", room: t("rooms.room"), color: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20" },
+      thu: { subject: t("subjects.tech"), teacher: "Prof. Herrera", room: t("rooms.it"), color: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20" },
+      fri: { subject: t("subjects.music"), teacher: "Prof. Rivas", room: t("rooms.music"), color: "bg-[#5856D6]/10 text-[#5856D6] dark:text-[#8B5CF6] border-[#5856D6]/20" },
     },
   ];
 
@@ -68,7 +68,7 @@ export function SchedulePreviewDemo() {
                   : "text-[#515154] dark:text-[#A1A1A6] hover:text-[#1D1D1F] dark:hover:text-white"
               }`}
             >
-              1º Medio A
+              {t("classExample")}
             </button>
             <button
               onClick={() => setSelectedView("teacher")}
@@ -83,7 +83,7 @@ export function SchedulePreviewDemo() {
           </div>
           <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#6E6E73] dark:text-[#A1A1A6] bg-black/5 dark:bg-white/5 px-2.5 py-1 rounded-full border border-black/5 dark:border-white/10 font-medium">
             <Calendar size={12} />
-            Periodo 2026
+            {t("periodLabel")}
           </span>
         </div>
       </div>
@@ -94,7 +94,7 @@ export function SchedulePreviewDemo() {
           <thead>
             <tr className="border-b border-black/5 dark:border-white/10">
               <th className="py-2.5 px-3 text-[11px] font-bold text-[#6E6E73] dark:text-[#636366] uppercase tracking-wider w-28">
-                Bloque
+                {t("blockLabel")}
               </th>
               <th className="py-2.5 px-3 text-[11px] font-bold text-[#515154] dark:text-[#A1A1A6] uppercase tracking-wider">
                 {t("days.mon")}
@@ -148,15 +148,15 @@ export function SchedulePreviewDemo() {
         <div className="flex items-center gap-4">
           <span className="flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-[#34C759]" />
-            100% Carga pedagógica cubierta
+            {t("coverage")}
           </span>
           <span className="hidden sm:flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-[#007AFF]" />
-            0 Ventanas docentes
+            {t("gaps")}
           </span>
         </div>
         <span className="text-[11px] text-[#0066CC] dark:text-[#52A6FF] font-semibold">
-          Optimizado en 12.4 segundos ⚡
+          {t("optimized")}
         </span>
       </div>
     </div>

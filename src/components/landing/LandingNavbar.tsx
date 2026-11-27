@@ -28,7 +28,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-[#1C1C1E]/80 backdrop-blur-[20px] border-b border-black/5 dark:border-white/10 transition-colors duration-200">
       <nav
-        aria-label="Main Navigation"
+        aria-label={t("navLabel")}
         className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4"
       >
         {/* Brand Logo with Apple HIG rounded-2xl container */}
@@ -51,7 +51,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
               Syncro<span className="text-[#0066CC] dark:text-[#52A6FF]">Time</span>
             </span>
             <span className="text-[10px] text-[#515154] dark:text-[#A1A1A6] tracking-wider uppercase font-semibold">
-              Horarios Inteligentes
+              {t("tagline")}
             </span>
           </div>
         </Link>
@@ -97,7 +97,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
             <button
               onClick={() => setLangDropdownOpen(!langDropdownOpen)}
               className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 border border-black/5 dark:border-white/10 text-xs font-semibold text-[#1D1D1F] dark:text-[#F5F5F7] transition-all cursor-pointer"
-              aria-label="Seleccionar idioma"
+              aria-label={t("selectLanguage")}
             >
               <Globe size={14} className="text-[#0066CC] dark:text-[#52A6FF]" />
               <span>{currentLang.flag} {currentLang.code.toUpperCase()}</span>
@@ -147,12 +147,12 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
             href={`${APP_URL}/${locale}/register`}
             className="px-3 py-1.5 rounded-full bg-gradient-to-r from-[#007AFF] to-[#5856D6] text-white text-xs font-semibold shadow-sm"
           >
-            Probar
+            {t("shortCta")}
           </Link>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-2 rounded-xl bg-black/5 dark:bg-white/5 text-[#515154] dark:text-[#A1A1A6] hover:text-[#1D1D1F] dark:hover:text-white"
-            aria-label="Abrir menú de navegación"
+            aria-label={t("openMenu")}
           >
             {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
@@ -201,7 +201,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
           </div>
 
           <div className="pt-3 border-t border-black/5 dark:border-white/10 flex items-center justify-between">
-            <span className="text-xs text-[#515154] dark:text-[#A1A1A6]">Idioma:</span>
+            <span className="text-xs text-[#515154] dark:text-[#A1A1A6]">{t("language")}:</span>
             <div className="flex items-center gap-2">
               {languages.map((lang) => (
                 <Link

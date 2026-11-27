@@ -14,7 +14,13 @@
       "pricing": "Pricing",
       "faq": "FAQ",
       "login": "Sign In",
-      "startTrial": "Start Free 7-Day Trial"
+      "startTrial": "Start Free 7-Day Trial",
+      "tagline": "Smart Timetables",
+      "shortCta": "Try",
+      "navLabel": "Main navigation",
+      "selectLanguage": "Select language",
+      "openMenu": "Open navigation menu",
+      "language": "Language"
     },
     "hero": {
       "badge": "⚡ Timetable optimization engine for schools & universities",
@@ -49,7 +55,32 @@
       },
       "teacher": "Teacher",
       "room": "Room",
-      "course": "Class"
+      "course": "Class",
+      "classExample": "Grade 9A",
+      "periodLabel": "Term 2026",
+      "blockLabel": "Period",
+      "coverage": "100% of teaching load covered",
+      "gaps": "0 teacher gaps",
+      "optimized": "Optimized in 12.4 seconds ⚡",
+      "subjects": {
+        "math": "Mathematics",
+        "language": "Literature",
+        "history": "History",
+        "science": "Science",
+        "english": "English",
+        "pe": "Physical Education",
+        "arts": "Visual Arts",
+        "tech": "Technology",
+        "music": "Music"
+      },
+      "rooms": {
+        "room": "Room 101",
+        "chem": "Chemistry Lab",
+        "gym": "Gym",
+        "art": "Art Studio",
+        "it": "IT Lab",
+        "music": "Music Room"
+      }
     },
     "problemSolution": {
       "badge": "The Modern Solution",
@@ -70,7 +101,10 @@
         "Balanced pedagogical blocks that respect teacher availability",
         "Fast one-click regeneration and flexible constraint tuning",
         "Teacher workload audit reports with instant PDF & Excel export"
-      ]
+      ],
+      "traditionalTag": "Inefficient and error-prone",
+      "recommended": "Recommended",
+      "syncroTag": "Guaranteed mathematical optimization"
     },
     "features": {
       "badge": "Key Capabilities",
@@ -122,7 +156,9 @@
       "feat4": "Official PDF & editable Excel (.xlsx) export",
       "feat5": "Teacher workload audit and contract hours tracker",
       "feat6": "Secure cloud access with multi-language UI (EN / ES / PT)",
-      "feat7": "Priority email and chat customer support"
+      "feat7": "Priority email and chat customer support",
+      "planTag": "FULL PLAN",
+      "planDesc": "Everything your institution needs to generate timetables without friction."
     },
     "faq": {
       "badge": "Frequently Asked Questions",
@@ -144,7 +180,8 @@
       "subtitle": "Join hundreds of academic institutions saving weeks of manual work with SyncroTime.",
       "primaryCta": "Start 7-Day Free Trial",
       "secondaryCta": "Sign In",
-      "note": "Quick 5-minute setup • No credit card required • Priority support"
+      "note": "Quick 5-minute setup • No credit card required • Priority support",
+      "badge": "100% risk-free trial"
     },
     "footer": {
       "description": "Leading SaaS platform for automated, conflict-free school and university timetable generation powered by mathematical optimization algorithms.",

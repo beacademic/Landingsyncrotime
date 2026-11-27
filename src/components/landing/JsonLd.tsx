@@ -6,6 +6,30 @@ interface JsonLdProps {
   faqList: Array<{ question: string; answer: string }>;
 }
 
+const FEATURES: Record<string, string[]> = {
+  es: [
+    "Motor algorítmico de optimización combinatoria sin cruces",
+    "Gestión de disponibilidad y restricciones docentes",
+    "Asignación automática de cursos, materias y salas",
+    "Exportación oficial a PDF y Excel (.xlsx)",
+    "Auditoría y control de carga horaria docente",
+  ],
+  en: [
+    "Conflict-free combinatorial optimization engine",
+    "Teacher availability and constraint management",
+    "Automatic assignment of classes, subjects and rooms",
+    "PDF and Excel (.xlsx) export",
+    "Teacher workload audit",
+  ],
+  pt: [
+    "Motor de otimização combinatória sem conflitos",
+    "Gestão de disponibilidade e restrições dos professores",
+    "Atribuição automática de turmas, disciplinas e salas",
+    "Exportação em PDF e Excel (.xlsx)",
+    "Auditoria da carga horária docente",
+  ],
+};
+
 export function JsonLd({ locale, baseUrl, faqList }: JsonLdProps) {
   const currentUrl = `${baseUrl}/${locale}/`;
 
@@ -32,7 +56,12 @@ export function JsonLd({ locale, baseUrl, faqList }: JsonLdProps) {
         name: locale === "es" ? "Prueba Gratuita" : locale === "pt" ? "Teste Grátis" : "Free Trial",
         price: "0",
         priceCurrency: "USD",
-        description: "7-Day Full Free Trial without restrictions",
+        description:
+          locale === "es"
+            ? "Prueba completa de 7 días, sin restricciones"
+            : locale === "pt"
+            ? "Teste completo de 7 dias, sem restrições"
+            : "7-Day Full Free Trial without restrictions",
       },
       {
         "@type": "Offer",
@@ -54,13 +83,7 @@ export function JsonLd({ locale, baseUrl, faqList }: JsonLdProps) {
       name: "BE Academic",
       url: "https://beacademics.com/",
     },
-    featureList: [
-      "Motor algorítmico de optimización combinatoria sin cruces",
-      "Gestión de disponibilidad y restricciones docentes",
-      "Asignación automática de cursos, materias y salas",
-      "Exportación oficial a PDF y Excel (.xlsx)",
-      "Auditoría y control de carga horaria docente",
-    ],
+    featureList: FEATURES[locale] ?? FEATURES.es,
   };
 
   const faqSchema = {

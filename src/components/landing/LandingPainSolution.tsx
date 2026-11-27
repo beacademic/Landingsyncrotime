@@ -53,7 +53,7 @@ export function LandingPainSolution() {
                   {t("traditionalTitle")}
                 </h3>
                 <span className="text-xs text-[#C9302C] dark:text-[#FF6961] font-semibold">
-                  Ineficiente y propenso a errores
+                  {t("traditionalTag")}
                 </span>
               </div>
             </div>
@@ -78,11 +78,11 @@ export function LandingPainSolution() {
                 <h3 className="text-lg font-bold text-[#1D1D1F] dark:text-white flex items-center gap-2 font-heading">
                   {t("syncroTitle")}
                   <span className="px-2.5 py-0.5 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/25 text-[#0066CC] dark:text-[#52A6FF] text-[11px] font-semibold">
-                    Recomendado
+                    {t("recommended")}
                   </span>
                 </h3>
                 <span className="text-xs text-[#1F7A38] dark:text-[#34C759] font-semibold">
-                  Optimización matemática garantizada
+                  {t("syncroTag")}
                 </span>
               </div>
             </div>

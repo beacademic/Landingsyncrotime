@@ -14,7 +14,13 @@
       "pricing": "Preços",
       "faq": "Perguntas Frequentes",
       "login": "Entrar",
-      "startTrial": "Testar Grátis por 7 Dias"
+      "startTrial": "Testar Grátis por 7 Dias",
+      "tagline": "Horários Inteligentes",
+      "shortCta": "Testar",
+      "navLabel": "Navegação principal",
+      "selectLanguage": "Selecionar idioma",
+      "openMenu": "Abrir menu de navegação",
+      "language": "Idioma"
     },
     "hero": {
       "badge": "⚡ Motor de otimização de horários para escolas e universidades",
@@ -49,7 +55,32 @@
       },
       "teacher": "Professor",
       "room": "Sala",
-      "course": "Turma"
+      "course": "Turma",
+      "classExample": "1º Ano A",
+      "periodLabel": "Período 2026",
+      "blockLabel": "Horário",
+      "coverage": "100% da carga horária coberta",
+      "gaps": "0 janelas de professores",
+      "optimized": "Otimizado em 12,4 segundos ⚡",
+      "subjects": {
+        "math": "Matemática",
+        "language": "Português",
+        "history": "História",
+        "science": "Ciências",
+        "english": "Inglês",
+        "pe": "Educação Física",
+        "arts": "Artes",
+        "tech": "Tecnologia",
+        "music": "Música"
+      },
+      "rooms": {
+        "room": "Sala 101",
+        "chem": "Lab. de Química",
+        "gym": "Ginásio",
+        "art": "Ateliê de Artes",
+        "it": "Lab. de Informática",
+        "music": "Sala de Música"
+      }
     },
     "problemSolution": {
       "badge": "A Mudança Definitiva",
@@ -70,7 +101,10 @@
         "Blocos pedagógicos balanceados respeitando as disponibilidades",
         "Ajustes rápidos e regeneração flexível com apenas um clique",
         "Relatórios de carga horária com exportação instantânea para PDF e Excel"
-      ]
+      ],
+      "traditionalTag": "Ineficiente e sujeito a erros",
+      "recommended": "Recomendado",
+      "syncroTag": "Otimização matemática garantida"
     },
     "features": {
       "badge": "Recursos Principais",
@@ -122,7 +156,9 @@
       "feat4": "Exportação oficial para PDF e Excel (.xlsx)",
       "feat5": "Módulo de auditoria de carga horária docente",
       "feat6": "Acesso seguro na nuvem com interface em PT / ES / EN",
-      "feat7": "Suporte prioritário por e-mail"
+      "feat7": "Suporte prioritário por e-mail",
+      "planTag": "PLANO COMPLETO",
+      "planDesc": "Tudo o que sua instituição precisa para gerar horários sem atrito."
     },
     "faq": {
       "badge": "Perguntas Frequentes",
@@ -144,7 +180,8 @@
       "subtitle": "Junte-se às instituições de ensino que economizam semanas de trabalho com o SyncroTime.",
       "primaryCta": "Começar Teste Grátis (7 Dias)",
       "secondaryCta": "Fazer Login",
-      "note": "Configuração rápida • Sem cartão de crédito • Suporte incluído"
+      "note": "Configuração rápida • Sem cartão de crédito • Suporte incluído",
+      "badge": "Teste 100% sem risco"
     },
     "footer": {
       "description": "Software SaaS especializado na geração automática de horários escolares e universitários sem conflitos por meio de otimização algorítmica.",

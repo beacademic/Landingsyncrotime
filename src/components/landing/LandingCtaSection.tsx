@@ -28,7 +28,7 @@ export function LandingCtaSection({ locale }: LandingCtaSectionProps) {
           <div className="relative z-10 max-w-3xl mx-auto">
             <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#0066CC] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-6">
               <Zap size={13} />
-              <span>Prueba 100% Sin Riesgo</span>
+              <span>{t("badge")}</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1D1D1F] dark:text-white tracking-tight leading-tight mb-4 font-heading" style={{ textWrap: "balance" }}>
