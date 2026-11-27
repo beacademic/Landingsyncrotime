@@ -24,7 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       sitemapEntries.push({
         url: pageUrl,
-        lastModified: new Date(),
         changeFrequency: route.changeFrequency,
         priority: route.priority,
         alternates: {
@@ -49,7 +48,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const locale of LOCALES) {
     sitemapEntries.push({
       url: `${baseUrl}${universityPath(locale)}`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
       alternates: { languages: universityAlternates },
