@@ -48,7 +48,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
           </div>
           <div className="flex flex-col">
             <span className="text-lg font-bold tracking-tight text-[#1D1D1F] dark:text-white font-heading">
-              Syncro<span className="text-[#007AFF] dark:text-[#52A6FF]">Time</span>
+              Syncro<span className="text-[#0066CC] dark:text-[#52A6FF]">Time</span>
             </span>
             <span className="text-[10px] text-[#515154] dark:text-[#A1A1A6] tracking-wider uppercase font-semibold">
               Horarios Inteligentes
@@ -99,7 +99,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
               className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 border border-black/5 dark:border-white/10 text-xs font-semibold text-[#1D1D1F] dark:text-[#F5F5F7] transition-all cursor-pointer"
               aria-label="Seleccionar idioma"
             >
-              <Globe size={14} className="text-[#007AFF] dark:text-[#52A6FF]" />
+              <Globe size={14} className="text-[#0066CC] dark:text-[#52A6FF]" />
               <span>{currentLang.flag} {currentLang.code.toUpperCase()}</span>
             </button>
 
@@ -112,7 +112,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
                     onClick={() => setLangDropdownOpen(false)}
                     className={`flex items-center gap-2.5 px-3.5 py-2 text-xs font-medium transition-colors ${
                       lang.code === locale
-                        ? "bg-[#007AFF]/10 text-[#007AFF] dark:text-[#52A6FF] font-semibold"
+                        ? "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] font-semibold"
                         : "text-[#515154] dark:text-[#A1A1A6] hover:bg-black/5 dark:hover:bg-white/5 hover:text-[#1D1D1F] dark:hover:text-white"
                     }`}
                   >
@@ -209,7 +209,7 @@ export function LandingNavbar({ locale }: LandingNavbarProps) {
                   href={`/${lang.code}`}
                   className={`px-2.5 py-1 rounded-full text-xs font-semibold ${
                     lang.code === locale
-                      ? "bg-[#007AFF] text-white"
+                      ? "bg-[#0066CC] text-white"
                       : "bg-black/5 dark:bg-white/5 text-[#515154] dark:text-[#A1A1A6]"
                   }`}
                 >

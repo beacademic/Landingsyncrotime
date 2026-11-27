@@ -25,7 +25,7 @@ export function LandingFAQ() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#007AFF] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#0066CC] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
             <HelpCircle size={13} />
             <span>{t("badge")}</span>
           </div>
@@ -57,7 +57,7 @@ export function LandingFAQ() {
                   </span>
                   <div
                     className={`w-8 h-8 rounded-full bg-black/5 dark:bg-white/5 border border-black/5 dark:border-white/10 flex items-center justify-center flex-shrink-0 transition-transform duration-200 ${
-                      isOpen ? "rotate-180 bg-[#007AFF]/15 text-[#007AFF] dark:text-[#52A6FF]" : "text-[#8E8E93]"
+                      isOpen ? "rotate-180 bg-[#007AFF]/15 text-[#0066CC] dark:text-[#52A6FF]" : "text-[#6E6E73]"
                     }`}
                   >
                     <ChevronDown size={18} />

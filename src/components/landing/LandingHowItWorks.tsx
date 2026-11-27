@@ -36,7 +36,7 @@ export function LandingHowItWorks() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#007AFF] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#0066CC] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
             <Compass size={13} />
             <span>{t("badge")}</span>
           </div>
@@ -60,10 +60,10 @@ export function LandingHowItWorks() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-6">
-                    <span className="font-mono text-3xl font-black text-[#007AFF] dark:text-[#52A6FF]">
+                    <span className="font-mono text-3xl font-black text-[#0066CC] dark:text-[#52A6FF]">
                       {step.num}
                     </span>
-                    <div className="w-10 h-10 rounded-2xl bg-black/5 dark:bg-white/5 border border-black/5 dark:border-white/10 flex items-center justify-center text-[#007AFF] dark:text-[#52A6FF] group-hover:scale-105 transition-transform">
+                    <div className="w-10 h-10 rounded-2xl bg-black/5 dark:bg-white/5 border border-black/5 dark:border-white/10 flex items-center justify-center text-[#0066CC] dark:text-[#52A6FF] group-hover:scale-105 transition-transform">
                       <Icon size={20} />
                     </div>
                   </div>

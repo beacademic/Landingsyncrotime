@@ -21,7 +21,7 @@ export function LandingFeatures() {
       title: t("f1Title"),
       desc: t("f1Desc"),
       glowColor: "#007AFF",
-      iconBg: "bg-[#007AFF]/10 text-[#007AFF] dark:text-[#52A6FF] border-[#007AFF]/20",
+      iconBg: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20",
     },
     {
       icon: UserCheck,
@@ -35,21 +35,21 @@ export function LandingFeatures() {
       title: t("f3Title"),
       desc: t("f3Desc"),
       glowColor: "#34C759",
-      iconBg: "bg-[#34C759]/10 text-[#34C759] border-[#34C759]/20",
+      iconBg: "bg-[#34C759]/10 text-[#1F7A38] dark:text-[#34C759] border-[#34C759]/20",
     },
     {
       icon: FileSpreadsheet,
       title: t("f4Title"),
       desc: t("f4Desc"),
       glowColor: "#FF9500",
-      iconBg: "bg-[#FF9500]/10 text-[#FF9500] dark:text-[#FF9F0A] border-[#FF9500]/20",
+      iconBg: "bg-[#FF9500]/10 text-[#A34F00] dark:text-[#FF9F0A] border-[#FF9500]/20",
     },
     {
       icon: BarChart3,
       title: t("f5Title"),
       desc: t("f5Desc"),
       glowColor: "#007AFF",
-      iconBg: "bg-[#007AFF]/10 text-[#007AFF] dark:text-[#52A6FF] border-[#007AFF]/20",
+      iconBg: "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] border-[#007AFF]/20",
     },
     {
       icon: Globe,
@@ -65,7 +65,7 @@ export function LandingFeatures() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#007AFF] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#0066CC] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
             <Layers size={13} />
             <span>{t("badge")}</span>
           </div>

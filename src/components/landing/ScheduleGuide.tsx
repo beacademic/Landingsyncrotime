@@ -33,7 +33,7 @@ export function ScheduleGuide() {
             <Image src="/logo.png" alt="" width={22} height={22} className="object-contain" />
           </span>
           <span className="text-lg font-bold tracking-tight font-heading">
-            Syncro<span className="text-[#007AFF] dark:text-[#52A6FF]">Time</span>
+            Syncro<span className="text-[#0066CC] dark:text-[#52A6FF]">Time</span>
           </span>
         </Link>
         <a href={`${APP_URL}/es/register`} className="inline-flex items-center min-h-11 px-4 rounded-full bg-gradient-to-r from-[#007AFF] to-[#5856D6] text-white text-sm font-semibold">
@@ -59,7 +59,7 @@ export function ScheduleGuide() {
           <ul className="space-y-3">
             {g.checklist.map((item) => (
               <li key={item} className={`flex gap-3 leading-relaxed ${muted}`}>
-                <CheckCircle2 className="w-5 h-5 text-[#34C759] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-5 h-5 text-[#1F7A38] dark:text-[#34C759] shrink-0" aria-hidden="true" />
                 <span>{item}</span>
               </li>
             ))}

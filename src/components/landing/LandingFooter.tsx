@@ -48,7 +48,7 @@ export function LandingFooter({ locale }: LandingFooterProps) {
                 />
               </div>
               <span className="text-lg font-bold tracking-tight text-[#1D1D1F] dark:text-white font-heading">
-                Syncro<span className="text-[#007AFF] dark:text-[#52A6FF]">Time</span>
+                Syncro<span className="text-[#0066CC] dark:text-[#52A6FF]">Time</span>
               </span>
             </Link>
 
@@ -68,7 +68,7 @@ export function LandingFooter({ locale }: LandingFooterProps) {
             )}
 
             <div className="pt-2 flex items-center gap-2">
-              <Globe size={14} className="text-[#007AFF] dark:text-[#52A6FF]" />
+              <Globe size={14} className="text-[#0066CC] dark:text-[#52A6FF]" />
               <span className="text-xs text-[#6E6E73] dark:text-[#A1A1A6]">{t("language")}:</span>
               <div className="flex items-center gap-2">
                 {languages.map((lang) => (
@@ -77,7 +77,7 @@ export function LandingFooter({ locale }: LandingFooterProps) {
                     href={`/${lang.code}/`}
                     className={`px-2.5 py-0.5 rounded-full text-xs transition-colors ${
                       lang.code === locale
-                        ? "bg-[#007AFF]/10 text-[#007AFF] dark:text-[#52A6FF] font-bold border border-[#007AFF]/25"
+                        ? "bg-[#007AFF]/10 text-[#0066CC] dark:text-[#52A6FF] font-bold border border-[#007AFF]/25"
                         : "text-[#6E6E73] dark:text-[#A1A1A6] hover:text-[#1D1D1F] dark:hover:text-white"
                     }`}
                   >
@@ -90,9 +90,9 @@ export function LandingFooter({ locale }: LandingFooterProps) {
 
           {/* Col 2: Navigation Links */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1D1D1F] dark:text-white mb-4">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#1D1D1F] dark:text-white mb-4">
               {t("navTitle")}
-            </h4>
+            </h3>
             <ul className="space-y-2.5 text-xs sm:text-sm">
               <li>
                 <a href={`/${locale}/#caracteristicas`} className="hover:text-[#007AFF] dark:hover:text-white transition-colors">
@@ -138,9 +138,9 @@ export function LandingFooter({ locale }: LandingFooterProps) {
 
           {/* Col 3: Legal & Auth */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1D1D1F] dark:text-white mb-4">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#1D1D1F] dark:text-white mb-4">
               {t("legalTitle")}
-            </h4>
+            </h3>
             <ul className="space-y-2.5 text-xs sm:text-sm">
               <li>
                 <Link href={`/${locale}/terms/`} className="hover:text-[#007AFF] dark:hover:text-white transition-colors">
@@ -171,9 +171,9 @@ export function LandingFooter({ locale }: LandingFooterProps) {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-black/5 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8E8E93]">
+        <div className="mt-12 pt-8 border-t border-black/5 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#6E6E73] dark:text-[#A1A1A6]">
           <p>© {new Date().getFullYear()} SyncroTime. {t("rights")}</p>
-          <p className="text-[11px] text-[#8E8E93]">
+          <p className="text-[11px] text-[#6E6E73] dark:text-[#A1A1A6]">
             {product.tagline} • {product.by}{" "}
             <a href="https://beacademics.com/" className="underline underline-offset-2 hover:text-[#007AFF]">
               BE Academic

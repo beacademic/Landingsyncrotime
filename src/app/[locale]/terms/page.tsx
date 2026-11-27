@@ -30,7 +30,11 @@ export async function generateMetadata({
 
   return {
     title,
-    description: "Términos y condiciones de uso de la plataforma SyncroTime.",
+    description: (({
+      es: "Condiciones de uso de SyncroTime, el generador de horarios: cuenta, suscripción, pagos, uso permitido y responsabilidades.",
+      en: "Terms of use for SyncroTime, the timetable generator: account, subscription, payments, acceptable use and responsibilities.",
+      pt: "Termos de uso do SyncroTime, o gerador de horários: conta, assinatura, pagamentos, uso permitido e responsabilidades.",
+    }) as Record<string, string>)[locale] ?? "Condiciones de uso de SyncroTime, el generador de horarios: cuenta, suscripción, pagos, uso permitido y responsabilidades.",
     alternates: {
       canonical: `${baseUrl}/${locale}/terms/`,
       languages: {

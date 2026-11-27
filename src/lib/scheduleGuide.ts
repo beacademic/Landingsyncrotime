@@ -6,7 +6,7 @@ export const GUIDE_SLUG = "como-hacer-un-horario-escolar";
 export const GUIDE_PATH = `/es/${GUIDE_SLUG}/`;
 
 export const SCHEDULE_GUIDE = {
-  title: "Cómo hacer un horario escolar sin topes: guía paso a paso",
+  title: "Cómo hacer un horario escolar sin topes",
   description:
     "Guía para armar un horario escolar sin cruces de docentes ni salas: datos que necesita, orden de trabajo, restricciones y revisión final.",
   navLabel: "Guía para hacer horarios",

@@ -64,8 +64,8 @@ export function LandingHero({ locale }: LandingHeroProps) {
           </div>
 
           {/* Micro-guarantee */}
-          <p className="text-xs sm:text-sm text-[#8E8E93] flex items-center gap-2 justify-center">
-            <ShieldCheck size={16} className="text-[#34C759]" />
+          <p className="text-xs sm:text-sm text-[#6E6E73] dark:text-[#A1A1A6] flex items-center gap-2 justify-center">
+            <ShieldCheck size={16} className="text-[#1F7A38] dark:text-[#34C759]" />
             <span>{t("microGuarantee")}</span>
           </p>
         </div>
@@ -78,7 +78,7 @@ export function LandingHero({ locale }: LandingHeroProps) {
         {/* Trust Badges & Stats Grid (Bento cards) */}
         <div className="mt-16 pt-12 border-t border-black/5 dark:border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div className="p-5 rounded-3xl bg-white dark:bg-[#2C2C2E] border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all">
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#007AFF] dark:text-[#52A6FF] font-mono flex items-center justify-center gap-2">
+            <div className="text-2xl sm:text-3xl font-extrabold text-[#0066CC] dark:text-[#52A6FF] font-mono flex items-center justify-center gap-2">
               <Clock size={20} />
               {t("stat1Value")}
             </div>
@@ -88,7 +88,7 @@ export function LandingHero({ locale }: LandingHeroProps) {
           </div>
 
           <div className="p-5 rounded-3xl bg-white dark:bg-[#2C2C2E] border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all">
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#34C759] font-mono flex items-center justify-center gap-2">
+            <div className="text-2xl sm:text-3xl font-extrabold text-[#1F7A38] dark:text-[#34C759] font-mono flex items-center justify-center gap-2">
               <Zap size={20} />
               {t("stat2Value")}
             </div>
@@ -108,7 +108,7 @@ export function LandingHero({ locale }: LandingHeroProps) {
           </div>
 
           <div className="p-5 rounded-3xl bg-white dark:bg-[#2C2C2E] border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all">
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#FF9500] font-mono flex items-center justify-center gap-2">
+            <div className="text-2xl sm:text-3xl font-extrabold text-[#A34F00] dark:text-[#FF9500] font-mono flex items-center justify-center gap-2">
               <Award size={20} />
               {t("stat4Value")}
             </div>

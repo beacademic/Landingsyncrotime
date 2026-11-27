@@ -30,7 +30,11 @@ export async function generateMetadata({
 
   return {
     title,
-    description: "Política de reembolsos y cancelaciones de SyncroTime.",
+    description: (({
+      es: "Cómo cancelar su suscripción de SyncroTime y en qué casos y plazos puede solicitar un reembolso de su compra.",
+      en: "How to cancel your SyncroTime subscription, and when and how you can request a refund for your purchase.",
+      pt: "Como cancelar a assinatura do SyncroTime e em quais casos e prazos você pode pedir o reembolso da compra.",
+    }) as Record<string, string>)[locale] ?? "Cómo cancelar su suscripción de SyncroTime y en qué casos y plazos puede solicitar un reembolso de su compra.",
     alternates: {
       canonical: `${baseUrl}/${locale}/refunds/`,
       languages: {

@@ -31,7 +31,11 @@ export async function generateMetadata({
 
   return {
     title,
-    description: "Política de privacidad y protección de datos de SyncroTime.",
+    description: (({
+      es: "Cómo SyncroTime trata y protege los datos personales: qué recopila, para qué los usa, con quién los comparte y sus derechos.",
+      en: "How SyncroTime handles and protects personal data: what it collects, why it uses it, who it is shared with and your rights.",
+      pt: "Como o SyncroTime trata e protege dados pessoais: o que coleta, para que usa, com quem compartilha e os seus direitos.",
+    }) as Record<string, string>)[locale] ?? "Cómo SyncroTime trata y protege los datos personales: qué recopila, para qué los usa, con quién los comparte y sus derechos.",
     alternates: {
       canonical: `${baseUrl}/${locale}/privacy/`,
       languages: {

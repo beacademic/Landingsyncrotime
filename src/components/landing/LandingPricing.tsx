@@ -33,7 +33,7 @@ export function LandingPricing({ locale }: LandingPricingProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#007AFF] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#007AFF]/10 border border-[#007AFF]/20 text-[#0066CC] dark:text-[#52A6FF] text-xs font-semibold uppercase tracking-wider mb-4">
             <Tag size={13} />
             <span>{t("badge")}</span>
           </div>
@@ -67,7 +67,7 @@ export function LandingPricing({ locale }: LandingPricingProps) {
               }`}
             >
               <span>{t("billingAnnual")}</span>
-              <span className="px-2 py-0.5 rounded-full bg-[#34C759]/15 text-[#34C759] text-[10px] font-bold border border-[#34C759]/25">
+              <span className="px-2 py-0.5 rounded-full bg-[#34C759]/15 text-[#1F7A38] dark:text-[#34C759] text-[10px] font-bold border border-[#34C759]/25">
                 {t("annualBadge")}
               </span>
             </button>
@@ -109,7 +109,7 @@ export function LandingPricing({ locale }: LandingPricingProps) {
                 </span>
                 <span className="text-[#515154] dark:text-[#A1A1A6] text-sm font-medium">USD {t("perMonth")}</span>
               </div>
-              <p className="text-xs text-[#007AFF] dark:text-[#52A6FF] font-semibold mt-2">
+              <p className="text-xs text-[#0066CC] dark:text-[#52A6FF] font-semibold mt-2">
                 {billingPeriod === "annual"
                   ? t("annualEquivalent")
                   : t("monthlyEquivalent")}
@@ -126,19 +126,19 @@ export function LandingPricing({ locale }: LandingPricingProps) {
             </Link>
 
             <p className="text-center text-xs text-[#6E6E73] dark:text-[#A1A1A6] mb-8 flex items-center justify-center gap-1.5">
-              <ShieldCheck size={14} className="text-[#34C759]" />
+              <ShieldCheck size={14} className="text-[#1F7A38] dark:text-[#34C759]" />
               <span>{t("subtext")}</span>
             </p>
 
             {/* Feature List */}
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#1D1D1F] dark:text-white mb-4">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-[#1D1D1F] dark:text-white mb-4">
                 {t("featuresTitle")}
-              </h4>
+              </h3>
               <ul className="space-y-3.5">
                 {features.map((feat, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-sm text-[#515154] dark:text-[#A1A1A6]">
-                    <div className="w-5 h-5 rounded-full bg-[#34C759]/10 border border-[#34C759]/25 flex items-center justify-center flex-shrink-0 mt-0.5 text-[#34C759]">
+                    <div className="w-5 h-5 rounded-full bg-[#34C759]/10 border border-[#34C759]/25 flex items-center justify-center flex-shrink-0 mt-0.5 text-[#1F7A38] dark:text-[#34C759]">
                       <Check size={12} />
                     </div>
                     <span className="leading-tight text-[#1D1D1F] dark:text-[#F5F5F7] font-medium">{feat}</span>
