@@ -6,13 +6,16 @@ import { ArrowLeft, ArrowRight, CheckCircle2, AlertTriangle } from "lucide-react
 import { setRequestLocale } from "next-intl/server";
 import { LandingFooter } from "@/components/landing/LandingFooter";
 import { UNIVERSITY_CONTENT, UNIVERSITY_SLUGS, universityPath, type Locale } from "@/lib/universityPage";
+import { ScheduleGuide } from "@/components/landing/ScheduleGuide";
+import { GUIDE_PATH, GUIDE_SLUG, SCHEDULE_GUIDE } from "@/lib/scheduleGuide";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.syncrotime.com";
 const baseUrl = (process.env.NEXT_PUBLIC_LANDING_URL || "https://syncrotime.com").replace(/\/$/, "");
 
-/** Páginas con slug propio por idioma (por ahora, la de universidades). */
+/** Páginas con slug propio: la de universidades en cada idioma y la guía de horarios en español. */
 export function generateStaticParams() {
-  return (Object.keys(UNIVERSITY_SLUGS) as Locale[]).map((locale) => ({ locale, page: UNIVERSITY_SLUGS[locale] }));
+  const universities = (Object.keys(UNIVERSITY_SLUGS) as Locale[]).map((locale) => ({ locale, page: UNIVERSITY_SLUGS[locale] as string }));
+  return [...universities, { locale: "es", page: GUIDE_SLUG }];
 }
 export const dynamicParams = false;
 
@@ -27,6 +30,15 @@ export async function generateMetadata({
   params: Promise<{ locale: string; page: string }>;
 }): Promise<Metadata> {
   const { locale, page } = await params;
+  if (locale === "es" && page === GUIDE_SLUG) {
+    const url = `${baseUrl}${GUIDE_PATH}`;
+    return {
+      title: SCHEDULE_GUIDE.title,
+      description: SCHEDULE_GUIDE.description,
+      alternates: { canonical: url },
+      openGraph: { title: SCHEDULE_GUIDE.title, description: SCHEDULE_GUIDE.description, url, siteName: "SyncroTime", locale: "es_ES", type: "article", images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630 }] },
+    };
+  }
   const l = resolve(locale, page);
   if (!l) return { title: "SyncroTime", robots: { index: false, follow: false } };
   setRequestLocale(l);
@@ -62,6 +74,10 @@ export default async function UniversityPage({
   params: Promise<{ locale: string; page: string }>;
 }) {
   const { locale, page } = await params;
+  if (locale === "es" && page === GUIDE_SLUG) {
+    setRequestLocale("es");
+    return <ScheduleGuide />;
+  }
   const l = resolve(locale, page);
   if (!l) notFound();
   setRequestLocale(l);

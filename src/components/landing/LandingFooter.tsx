@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { Globe } from "lucide-react";
 import { UNIVERSITY_CONTENT, universityPath, type Locale } from "@/lib/universityPage";
+import { GUIDE_PATH, SCHEDULE_GUIDE } from "@/lib/scheduleGuide";
 
 interface LandingFooterProps {
   locale: string;
@@ -103,6 +104,13 @@ export function LandingFooter({ locale }: LandingFooterProps) {
                 <li>
                   <Link href={universityPath(locale as Locale)} className="hover:text-[#007AFF] dark:hover:text-white transition-colors">
                     {UNIVERSITY_CONTENT[locale as Locale].navLabel}
+                  </Link>
+                </li>
+              )}
+              {locale === "es" && (
+                <li>
+                  <Link href={GUIDE_PATH} className="hover:text-[#007AFF] dark:hover:text-white transition-colors">
+                    {SCHEDULE_GUIDE.navLabel}
                   </Link>
                 </li>
               )}
