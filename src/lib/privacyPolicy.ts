@@ -11,7 +11,7 @@
  */
 export type PolicyLocale = "es" | "en" | "pt";
 
-export const POLICY_VERSION = "2.1";
+export const POLICY_VERSION = "2.2";
 export const PRIVACY_EMAIL = "beacademic.ltda@gmail.com";
 
 export type Block = { p: string } | { ul: string[] };
@@ -44,7 +44,7 @@ export interface PolicyContent {
 
 const es: PolicyContent = {
   title: "Política de Privacidad",
-  updated: "Última actualización: 18 de noviembre de 2026 · versión 2.1",
+  updated: "Última actualización: 27 de noviembre de 2026 · versión 2.2",
   back: "Volver al inicio",
   backToPricing: "Volver a precios",
   intro: [
@@ -94,6 +94,13 @@ const es: PolicyContent = {
       recipients: "Ninguno, salvo requerimiento de una autoridad",
       retention: "Los plazos de prescripción que fije la ley",
     },
+    {
+      purpose: "Medir las visitas a syncrotime.com y el resultado de los anuncios",
+      data: "Identificadores de cookies, páginas visitadas, dispositivo y ubicación aproximada",
+      basis: "Su consentimiento",
+      recipients: "Google",
+      retention: "Según la duración de cada cookie y la configuración de Google",
+    },
   ],
   sections: [
     {
@@ -124,7 +131,7 @@ const es: PolicyContent = {
       title: "3. Cookies",
       blocks: [
         {
-          p: "El sitio **syncrotime.com** no usa cookies. La plataforma **app.syncrotime.com** usa solo cookies estrictamente necesarias: las de sesión y seguridad de la autenticación (por ejemplo, `__session`, que dura hasta 12 horas de inactividad) y una cookie de preferencia de idioma (`NEXT_LOCALE`). No usamos cookies de análisis ni de marketing, por eso no pedimos consentimiento para ellas.",
+          p: "El sitio **syncrotime.com** usa cookies de análisis y de marketing de Google **solo si usted las autoriza** en el aviso de cookies, como `_ga` (Google Analytics, hasta 2 años) y `_gcl_au` (Google Ads, hasta 90 días). Si no las autoriza, no se carga ninguna herramienta de Google. Su elección se guarda en su navegador durante 12 meses y puede cambiarla o retirarla con el botón «Preferencias de cookies». La plataforma **app.syncrotime.com** usa solo cookies estrictamente necesarias: las de sesión y seguridad de la autenticación (por ejemplo, `__session`, que dura hasta 12 horas de inactividad) y una cookie de preferencia de idioma (`NEXT_LOCALE`). La plataforma no usa cookies de análisis ni de marketing, por eso allí no pedimos consentimiento.",
         },
         {
           p: "Al pagar, **Paddle** puede instalar las cookies que necesite para procesar el pago, según sus propias políticas.",
@@ -141,6 +148,7 @@ const es: PolicyContent = {
             "**Paddle:** pagos y facturación, como distribuidor autorizado (*Merchant of Record*).",
             "**Resend:** envío de correos del servicio.",
             "**GitHub y Cloudflare:** entrega del sitio syncrotime.com.",
+            "**Google (Google Tag Manager, Analytics y Ads):** medición de visitas y de anuncios en syncrotime.com, solo con su consentimiento.",
           ],
         },
         {
@@ -231,7 +239,7 @@ const es: PolicyContent = {
 
 const en: PolicyContent = {
   title: "Privacy Policy",
-  updated: "Last updated: November 18, 2026 · version 2.1",
+  updated: "Last updated: November 27, 2026 · version 2.2",
   back: "Back to home",
   backToPricing: "Back to pricing",
   intro: [
@@ -281,6 +289,13 @@ const en: PolicyContent = {
       recipients: "None, unless required by an authority",
       retention: "The limitation periods set by law",
     },
+    {
+      purpose: "Measure visits to syncrotime.com and ad performance",
+      data: "Cookie identifiers, pages visited, device and approximate location",
+      basis: "Your consent",
+      recipients: "Google",
+      retention: "According to each cookie's lifetime and Google settings",
+    },
   ],
   sections: [
     {
@@ -311,7 +326,7 @@ const en: PolicyContent = {
       title: "3. Cookies",
       blocks: [
         {
-          p: "The **syncrotime.com** website does not use cookies. The **app.syncrotime.com** platform uses only strictly necessary cookies: authentication session and security cookies (for example, `__session`, which lasts up to 12 hours of inactivity) and a language preference cookie (`NEXT_LOCALE`). We do not use analytics or marketing cookies, so we do not ask for consent for them.",
+          p: "The **syncrotime.com** website uses Google analytics and marketing cookies **only if you allow them** in the cookie notice, such as `_ga` (Google Analytics, up to 2 years) and `_gcl_au` (Google Ads, up to 90 days). If you do not allow them, no Google tool is loaded. Your choice is stored in your browser for 12 months and you can change or withdraw it with the \"Cookie preferences\" button. The **app.syncrotime.com** platform uses only strictly necessary cookies: authentication session and security cookies (for example, `__session`, which lasts up to 12 hours of inactivity) and a language preference cookie (`NEXT_LOCALE`). The platform does not use analytics or marketing cookies, so we do not ask for consent there.",
         },
         {
           p: "When you pay, **Paddle** may set the cookies it needs to process the payment, under its own policies.",
@@ -328,6 +343,7 @@ const en: PolicyContent = {
             "**Paddle:** payments and billing, as Merchant of Record.",
             "**Resend:** delivery of service emails.",
             "**GitHub and Cloudflare:** delivery of the syncrotime.com website.",
+            "**Google (Google Tag Manager, Analytics and Ads):** measurement of visits and ads on syncrotime.com, only with your consent.",
           ],
         },
         {
@@ -418,7 +434,7 @@ const en: PolicyContent = {
 
 const pt: PolicyContent = {
   title: "Política de Privacidade",
-  updated: "Última atualização: 18 de novembro de 2026 · versão 2.1",
+  updated: "Última atualização: 27 de novembro de 2026 · versão 2.2",
   back: "Voltar ao início",
   backToPricing: "Voltar aos preços",
   intro: [
@@ -468,6 +484,13 @@ const pt: PolicyContent = {
       recipients: "Nenhum, salvo exigência de uma autoridade",
       retention: "Os prazos de prescrição fixados em lei",
     },
+    {
+      purpose: "Medir as visitas ao syncrotime.com e o resultado dos anúncios",
+      data: "Identificadores de cookies, páginas visitadas, dispositivo e localização aproximada",
+      basis: "Seu consentimento",
+      recipients: "Google",
+      retention: "Conforme a duração de cada cookie e as configurações do Google",
+    },
   ],
   sections: [
     {
@@ -498,7 +521,7 @@ const pt: PolicyContent = {
       title: "3. Cookies",
       blocks: [
         {
-          p: "O site **syncrotime.com** não usa cookies. A plataforma **app.syncrotime.com** usa apenas cookies estritamente necessários: os de sessão e segurança da autenticação (por exemplo, `__session`, que dura até 12 horas de inatividade) e um cookie de preferência de idioma (`NEXT_LOCALE`). Não usamos cookies de análise nem de marketing, por isso não pedimos consentimento para eles.",
+          p: "O site **syncrotime.com** usa cookies de análise e de marketing do Google **somente se você autorizar** no aviso de cookies, como `_ga` (Google Analytics, até 2 anos) e `_gcl_au` (Google Ads, até 90 dias). Se você não autorizar, nenhuma ferramenta do Google é carregada. Sua escolha fica guardada no navegador por 12 meses e pode ser alterada ou retirada no botão «Preferências de cookies». A plataforma **app.syncrotime.com** usa apenas cookies estritamente necessários: os de sessão e segurança da autenticação (por exemplo, `__session`, que dura até 12 horas de inatividade) e um cookie de preferência de idioma (`NEXT_LOCALE`). A plataforma não usa cookies de análise nem de marketing, por isso lá não pedimos consentimento.",
         },
         {
           p: "Ao pagar, a **Paddle** pode instalar os cookies de que precisa para processar o pagamento, conforme suas próprias políticas.",
@@ -515,6 +538,7 @@ const pt: PolicyContent = {
             "**Paddle:** pagamentos e cobrança, como distribuidora autorizada (*Merchant of Record*).",
             "**Resend:** envio dos e-mails do serviço.",
             "**GitHub e Cloudflare:** entrega do site syncrotime.com.",
+            "**Google (Google Tag Manager, Analytics e Ads):** medição de visitas e de anúncios em syncrotime.com, somente com seu consentimento.",
           ],
         },
         {

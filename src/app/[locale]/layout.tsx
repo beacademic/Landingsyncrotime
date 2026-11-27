@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locales } from "@/i18n/request";
+import { CookieConsent } from "@/components/consent/CookieConsent";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -152,6 +153,7 @@ export default async function LocaleLayout({
       <body className="antialiased min-h-screen font-sans">
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
+          <CookieConsent locale={locale} />
         </NextIntlClientProvider>
       </body>
     </html>
