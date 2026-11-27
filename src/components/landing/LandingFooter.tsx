@@ -7,7 +7,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { Globe } from "lucide-react";
 import { UNIVERSITY_CONTENT, universityPath, type Locale } from "@/lib/universityPage";
-import { GUIDE_PATH, SCHEDULE_GUIDE } from "@/lib/scheduleGuide";
+import { ARTICLES, articlePath } from "@/lib/articles";
 
 const PRODUCT_LINE: Record<string, { tagline: string; by: string }> = {
   es: { tagline: "Generador de horarios escolares y universitarios", by: "Un producto de" },
@@ -126,13 +126,13 @@ export function LandingFooter({ locale }: LandingFooterProps) {
                   </Link>
                 </li>
               )}
-              {locale === "es" && (
-                <li>
-                  <Link href={GUIDE_PATH} className="hover:text-[#007AFF] dark:hover:text-white transition-colors">
-                    {SCHEDULE_GUIDE.navLabel}
+              {ARTICLES.filter((a) => a.locale === locale).map((a) => (
+                <li key={a.slug}>
+                  <Link href={articlePath(a)} className="hover:text-[#007AFF] dark:hover:text-white transition-colors">
+                    {a.navLabel}
                   </Link>
                 </li>
-              )}
+              ))}
             </ul>
           </div>
 

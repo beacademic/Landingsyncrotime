@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { universityPath } from "@/lib/universityPage";
-import { GUIDE_PATH } from "@/lib/scheduleGuide";
+import { ARTICLES, articlePath } from "@/lib/articles";
 
 export const dynamic = "force-static";
 
@@ -55,7 +55,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  sitemapEntries.push({ url: `${baseUrl}${GUIDE_PATH}`, changeFrequency: "monthly", priority: 0.7 });
+  for (const article of ARTICLES) {
+    sitemapEntries.push({ url: `${baseUrl}${articlePath(article)}`, changeFrequency: "monthly", priority: 0.7 });
+  }
 
   return sitemapEntries;
 }

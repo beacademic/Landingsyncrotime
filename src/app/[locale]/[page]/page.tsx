@@ -7,15 +7,15 @@ import { setRequestLocale } from "next-intl/server";
 import { LandingFooter } from "@/components/landing/LandingFooter";
 import { UNIVERSITY_CONTENT, UNIVERSITY_SLUGS, universityPath, type Locale } from "@/lib/universityPage";
 import { ScheduleGuide } from "@/components/landing/ScheduleGuide";
-import { GUIDE_PATH, GUIDE_SLUG, SCHEDULE_GUIDE } from "@/lib/scheduleGuide";
+import { ARTICLES, articlePath } from "@/lib/articles";
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://app.syncrotime.com";
 const baseUrl = (process.env.NEXT_PUBLIC_LANDING_URL || "https://syncrotime.com").replace(/\/$/, "");
 
-/** Páginas con slug propio: la de universidades en cada idioma y la guía de horarios en español. */
+/** Páginas con slug propio: la de universidades en cada idioma y los artículos (guías y comparativas). */
 export function generateStaticParams() {
   const universities = (Object.keys(UNIVERSITY_SLUGS) as Locale[]).map((locale) => ({ locale, page: UNIVERSITY_SLUGS[locale] as string }));
-  return [...universities, { locale: "es", page: GUIDE_SLUG }];
+  return [...universities, ...ARTICLES.map((a) => ({ locale: a.locale, page: a.slug }))];
 }
 export const dynamicParams = false;
 
@@ -30,13 +30,14 @@ export async function generateMetadata({
   params: Promise<{ locale: string; page: string }>;
 }): Promise<Metadata> {
   const { locale, page } = await params;
-  if (locale === "es" && page === GUIDE_SLUG) {
-    const url = `${baseUrl}${GUIDE_PATH}`;
+  const article = ARTICLES.find((a) => a.locale === locale && a.slug === page);
+  if (article) {
+    const url = `${baseUrl}${articlePath(article)}`;
     return {
-      title: SCHEDULE_GUIDE.title,
-      description: SCHEDULE_GUIDE.description,
+      title: article.title,
+      description: article.description,
       alternates: { canonical: url },
-      openGraph: { title: SCHEDULE_GUIDE.title, description: SCHEDULE_GUIDE.description, url, siteName: "SyncroTime", locale: "es_ES", type: "article", images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630 }] },
+      openGraph: { title: article.title, description: article.description, url, siteName: "SyncroTime", locale: article.locale === "pt" ? "pt_BR" : "es_ES", type: "article", images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630 }] },
     };
   }
   const l = resolve(locale, page);
@@ -74,9 +75,10 @@ export default async function UniversityPage({
   params: Promise<{ locale: string; page: string }>;
 }) {
   const { locale, page } = await params;
-  if (locale === "es" && page === GUIDE_SLUG) {
-    setRequestLocale("es");
-    return <ScheduleGuide />;
+  const article = ARTICLES.find((a) => a.locale === locale && a.slug === page);
+  if (article) {
+    setRequestLocale(article.locale);
+    return <ScheduleGuide article={article} />;
   }
   const l = resolve(locale, page);
   if (!l) notFound();
