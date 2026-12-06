@@ -1,4 +1,5 @@
 import React from "react";
+import { SOCIAL_LINKS } from "@/lib/social";
 
 interface JsonLdProps {
   locale: string;
@@ -110,6 +111,7 @@ export function JsonLd({ locale, baseUrl, faqList }: JsonLdProps) {
       name: "BE Academic",
       legalName: "Sociedad de Formación BE Academic Limitada",
       url: "https://beacademics.com/",
+      sameAs: Object.values(SOCIAL_LINKS),
     },
     contactPoint: {
       "@type": "ContactPoint",
