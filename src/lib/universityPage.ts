@@ -104,7 +104,7 @@ export const UNIVERSITY_CONTENT: Record<Locale, UniversityContent> = {
     faqs: [
       {
         q: "¿SyncroTime sirve para universidades e institutos?",
-        a: "Sí. SyncroTime se usa en colegios, liceos técnicos, institutos profesionales, universidades y academias de cualquier tamaño y estructura horaria.",
+        a: "Sí. SyncroTime sirve para colegios, liceos técnicos, institutos profesionales, universidades y academias de cualquier tamaño y estructura horaria.",
       },
       {
         q: "¿Puedo respetar la disponibilidad de docentes por hora?",

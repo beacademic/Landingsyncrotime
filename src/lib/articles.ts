@@ -5,6 +5,7 @@
 import { GUIDE_SLUG, SCHEDULE_GUIDE } from "@/lib/scheduleGuide";
 import { PT_GUIDE } from "@/lib/guidePt";
 import { ASC_ALTERNATIVE } from "@/lib/ascAlternative";
+import { BEST_SCHOOLS, BEST_UNIVERSITIES } from "@/lib/bestGenerators";
 import type { Locale } from "@/lib/universityPage";
 
 export interface Article {
@@ -42,4 +43,6 @@ export const ARTICLES: readonly Article[] = [
   },
   PT_GUIDE,
   ASC_ALTERNATIVE,
+  BEST_SCHOOLS,
+  BEST_UNIVERSITIES,
 ];
