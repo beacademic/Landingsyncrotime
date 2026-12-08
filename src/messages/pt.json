@@ -25,12 +25,12 @@
     "hero": {
       "badge": "⚡ Motor de otimização de horários para escolas e universidades",
       "title1": "Gerador de Horários Escolares",
-      "titleHighlight": "100% Automático e sem Conflitos",
-      "subtitle": "Gere grades horárias completas para escolas e faculdades em menos de 15 minutos. Elimine planilhas manuais, choques de professores e janelas excessivas com precisão matemática.",
+      "titleHighlight": "Automático e sem Conflitos",
+      "subtitle": "O SyncroTime é um software online que gera horários para escolas e universidades. Você cadastra professores, turmas, salas e restrições, e o motor de otimização monta a grade sem choques de professores nem de salas.",
       "ctaPrimary": "Iniciar Teste Grátis de 7 Dias",
       "ctaSecondary": "Ver Demonstração",
       "microGuarantee": "Sem cartão de crédito • Pronto em 5 minutos • Suporte especializado",
-      "trustTitle": "Usado por diretores, coordenadores pedagógicos e gestores escolares",
+      "trustTitle": "Feito para diretores, coordenadores pedagógicos e gestores escolares",
       "stat1Value": "15 min",
       "stat1Label": "Tempo médio de geração",
       "stat2Value": "0",
@@ -59,7 +59,7 @@
       "classExample": "1º Ano A",
       "periodLabel": "Período 2026",
       "blockLabel": "Horário",
-      "coverage": "100% da carga horária coberta",
+      "coverage": "Carga horária coberta",
       "gaps": "0 janelas de professores",
       "optimized": "Otimizado em 12,4 segundos ⚡",
       "subjects": {
@@ -97,21 +97,21 @@
       "syncroTitle": "Com o SyncroTime (Automático)",
       "syncroItems": [
         "Geração matemática completa em menos de 15 minutos",
-        "Validação algorítmica rigorosa: Garantia de zero choques de horários",
+        "Validação algorítmica de choques de professores, turmas e salas",
         "Blocos pedagógicos balanceados respeitando as disponibilidades",
         "Ajustes rápidos e regeneração flexível com apenas um clique",
         "Relatórios de carga horária com exportação instantânea para PDF e Excel"
       ],
       "traditionalTag": "Ineficiente e sujeito a erros",
       "recommended": "Recomendado",
-      "syncroTag": "Otimização matemática garantida"
+      "syncroTag": "Otimização matemática"
     },
     "features": {
       "badge": "Recursos Principais",
       "title": "Tudo o que você precisa para dominar a gestão de horários",
       "subtitle": "Ferramentas acadêmicas avançadas projetadas para simplificar o trabalho da coordenação pedagógica.",
       "f1Title": "Motor Algorítmico sem Conflitos",
-      "f1Desc": "Processa milhões de combinações matemáticas para encontrar a distribuição perfeita respeitando 100% das restrições.",
+      "f1Desc": "Avalia combinações de professores, turmas, horários e salas para encontrar uma distribuição que respeite as restrições que você define.",
       "f2Title": "Gestão de Disponibilidade dos Professores",
       "f2Desc": "Configure dias livres, turnos parciais, limite máximo de aulas consecutivas e jornadas diárias facilmente.",
       "f3Title": "Distribuição de Turmas, Disciplinas e Salas",
@@ -120,7 +120,7 @@
       "f4Desc": "Gere documentos profissionais prontos para imprimir para turmas, professores e mural geral, além de planilhas Excel editáveis.",
       "f5Title": "Auditoria de Carga Horária Docente",
       "f5Desc": "Monitore em tempo real as horas contratadas versus aulas alocadas para evitar sobrecargas e passivos trabalhistas.",
-      "f6Title": "100% Nuvem, Ágil e Multilíngue",
+      "f6Title": "Na Nuvem, Ágil e Multilíngue",
       "f6Desc": "Acesse de qualquer navegador sem instalar programas pesados. Plataforma com suporte total em Português, Espanhol e Inglês."
     },
     "howItWorks": {
@@ -158,14 +158,15 @@
       "feat6": "Acesso seguro na nuvem com interface em PT / ES / EN",
       "feat7": "Suporte prioritário por e-mail",
       "planTag": "PLANO COMPLETO",
-      "planDesc": "Tudo o que sua instituição precisa para gerar horários sem atrito."
+      "planDesc": "Tudo o que sua instituição precisa para gerar horários sem atrito.",
+      "bothPrices": "USD 42 por mês ou USD 400 por ano (equivale a USD 33 por mês)."
     },
     "faq": {
       "badge": "Perguntas Frequentes",
       "title": "Tire todas as suas dúvidas",
       "subtitle": "Respostas claras para as principais perguntas sobre o nosso gerador de horários escolares.",
-      "q1": "Como o SyncroTime garante que não haverá choques de professores ou salas?",
-      "a1": "O SyncroTime utiliza um motor de otimização combinatória avançado, que testa matematicamente milhões de possibilidades sob regras rígidas. O sistema nunca alocará um professor em duas turmas no mesmo horário nem sobreporá salas.",
+      "q1": "Como o SyncroTime evita choques de professores ou salas?",
+      "a1": "O motor de otimização trata os choques como regras obrigatórias: não coloca um professor em duas turmas no mesmo horário nem sobrepõe salas. Se as restrições não permitirem uma solução, é preciso ajustá-las. Revise sempre a grade antes de publicá-la.",
       "q2": "Posso configurar restrições para professores com contratos parciais?",
       "a2": "Sim. Você pode definir os dias e horários em que cada professor está disponível, limitar a quantidade máxima de aulas por dia e evitar tempos vagos excessivos.",
       "q3": "Como funciona o teste gratuito de 7 dias?",
@@ -173,15 +174,19 @@
       "q4": "Posso exportar e imprimir a grade horária gerada?",
       "a4": "Sim. O SyncroTime gera arquivos PDF em alta resolução prontos para impressão (por turma, por professor e visão geral da escola) e planilhas Excel (.xlsx) totalmente editáveis.",
       "q5": "Quais tipos de instituições de ensino podem usar o SyncroTime?",
-      "a5": "O SyncroTime atende escolas de ensino fundamental e médio, colégios técnicos, faculdades, universidades e cursos preparatórios de qualquer porte."
+      "a5": "O SyncroTime atende escolas de ensino fundamental e médio, colégios técnicos, faculdades, universidades e cursos preparatórios de qualquer porte.",
+      "q6": "Quanto custa o SyncroTime?",
+      "a6": "USD 42 por mês ou USD 400 por ano, com professores, disciplinas, salas e turmas ilimitados e até 40 gerações de horários por dia. Antes, você pode testar 7 dias grátis, sem cartão.",
+      "q7": "Qual é a diferença entre SyncroTime e SyncroEdu?",
+      "a7": "São dois produtos distintos da BE Academic. O SyncroTime gera horários para escolas e universidades de qualquer país. O SyncroEdu é para escolas do Chile: além do horário, verifica as regras chilenas de carga docente e gerencia substituições."
     },
     "ctaSection": {
       "title": "Pronto para gerar sua grade horária em minutos?",
-      "subtitle": "Junte-se às instituições de ensino que economizam semanas de trabalho com o SyncroTime.",
+      "subtitle": "Teste o SyncroTime com os dados da sua instituição antes de decidir.",
       "primaryCta": "Começar Teste Grátis (7 Dias)",
       "secondaryCta": "Fazer Login",
       "note": "Configuração rápida • Sem cartão de crédito • Suporte incluído",
-      "badge": "Teste 100% sem risco"
+      "badge": "Teste sem cartão"
     },
     "footer": {
       "description": "Software SaaS especializado na geração automática de horários escolares e universitários sem conflitos por meio de otimização algorítmica.",

@@ -1,0 +1,18 @@
+# SyncroTime
+
+> Software en línea que genera horarios para colegios y universidades, sin cruces de docentes ni salas. Es un producto de BE Academic (Chile), disponible en español, inglés y portugués.
+
+- Precio: USD 42 al mes o USD 400 al año, con docentes, asignaturas, salas y cursos ilimitados y hasta 40 generaciones al día.
+- Prueba: 7 días gratis, sin tarjeta. Durante la prueba los PDF llevan sello de agua.
+- Exporta a PDF y Excel. Carga datos a mano o por CSV.
+- No incluye módulo de sustituciones ni aplicación móvil propia.
+- No valida la normativa chilena (regla 65/35, horas PIE): para eso BE Academic ofrece [SyncroEdu](https://beacademics.com/syncroedu/), que es otro producto.
+
+## Páginas
+- [Español](https://syncrotime.com/es/)
+- [English](https://syncrotime.com/en/)
+- [Português](https://syncrotime.com/pt/)
+- [Horarios universitarios](https://syncrotime.com/es/horarios-universitarios/)
+- [Cómo hacer un horario escolar](https://syncrotime.com/es/como-hacer-un-horario-escolar/)
+- [Alternativa a aSc Horarios](https://syncrotime.com/es/alternativa-asc-horarios/)
+- [Como fazer o horário escolar](https://syncrotime.com/pt/como-fazer-horario-escolar/)

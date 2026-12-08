@@ -75,6 +75,8 @@ export default async function LocalePage({
     { question: faqT("q3"), answer: faqT("a3") },
     { question: faqT("q4"), answer: faqT("a4") },
     { question: faqT("q5"), answer: faqT("a5") },
+    { question: faqT("q6"), answer: faqT("a6") },
+    { question: faqT("q7"), answer: faqT("a7") },
   ];
 
   return (

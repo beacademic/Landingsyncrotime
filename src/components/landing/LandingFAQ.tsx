@@ -14,6 +14,8 @@ export function LandingFAQ() {
     { q: t("q3"), a: t("a3") },
     { q: t("q4"), a: t("a4") },
     { q: t("q5"), a: t("a5") },
+    { q: t("q6"), a: t("a6") },
+    { q: t("q7"), a: t("a7") },
   ];
 
   const toggleIndex = (idx: number) => {
@@ -64,11 +66,10 @@ export function LandingFAQ() {
                   </div>
                 </button>
 
-                {isOpen && (
-                  <div className="px-6 pb-6 pt-1 text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed border-t border-black/5 dark:border-white/5">
-                    {item.a}
-                  </div>
-                )}
+                {/* Siempre en el HTML (oculta) para los buscadores que no ejecutan JavaScript. */}
+                <div hidden={!isOpen} className="px-6 pb-6 pt-1 text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed border-t border-black/5 dark:border-white/5">
+                  {item.a}
+                </div>
               </div>
             );
           })}

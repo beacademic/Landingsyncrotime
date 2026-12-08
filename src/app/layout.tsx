@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     template: "%s | SyncroTime",
   },
   description:
-    "Optimiza los horarios de tu institución educativa en minutos con nuestro motor de optimización algorítmica y combinatoria. Cero choques de docentes, salas o asignaturas.",
+    "Genere los horarios de su institución educativa con un motor de optimización, sin cruces de docentes ni salas.",
   icons: {
     icon: "/icon.png",
     apple: "/icon.png",

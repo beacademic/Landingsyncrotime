@@ -4,7 +4,7 @@
     "description": "Generate conflict-free school and university timetables in minutes with an optimization engine. Export to PDF and Excel. Start your 7-day free trial.",
     "keywords": "school timetable generator, automatic schedule maker, class schedule generator, school scheduling software, master schedule builder, university timetable software, conflict-free teacher schedule, timetabling software",
     "ogTitle": "SyncroTime: school & university timetable generator",
-    "ogDescription": "Build complex school & college timetables in minutes with zero teacher or room conflicts. Free 7-day trial."
+    "ogDescription": "Build complex school and college timetables in minutes, without teacher or room conflicts. Free 7-day trial."
   },
   "landing": {
     "nav": {
@@ -25,12 +25,12 @@
     "hero": {
       "badge": "⚡ Timetable optimization engine for schools & universities",
       "title1": "Automated School Timetable Generator",
-      "titleHighlight": "100% Conflict-Free Scheduling",
-      "subtitle": "Generate complete master timetables for schools and colleges in under 15 minutes. Eliminate manual spreadsheet chaos, teacher overlaps, and excessive idle gaps with mathematical precision.",
+      "titleHighlight": "Conflict-Free Scheduling",
+      "subtitle": "SyncroTime is online software that builds timetables for schools and universities. You load teachers, classes, rooms and constraints, and the optimization engine builds the timetable without teacher or room clashes.",
       "ctaPrimary": "Start 7-Day Free Trial",
       "ctaSecondary": "View Live Preview",
       "microGuarantee": "No credit card required • Ready in 5 minutes • Dedicated support",
-      "trustTitle": "Trusted by headmasters, academic coordinators, and school administrators",
+      "trustTitle": "Designed for headteachers, academic coordinators and school administrators",
       "stat1Value": "15 min",
       "stat1Label": "Average generation time",
       "stat2Value": "0",
@@ -59,7 +59,7 @@
       "classExample": "Grade 9A",
       "periodLabel": "Term 2026",
       "blockLabel": "Period",
-      "coverage": "100% of teaching load covered",
+      "coverage": "Teaching load covered",
       "gaps": "0 teacher gaps",
       "optimized": "Optimized in 12.4 seconds ⚡",
       "subjects": {
@@ -97,21 +97,21 @@
       "syncroTitle": "With SyncroTime (Automated)",
       "syncroItems": [
         "Complete mathematical timetable generation in under 15 minutes",
-        "Strict algorithmic validation: Guaranteed zero schedule clashes",
+        "Algorithmic checks for teacher, class and room clashes",
         "Balanced pedagogical blocks that respect teacher availability",
         "Fast one-click regeneration and flexible constraint tuning",
         "Teacher workload audit reports with instant PDF & Excel export"
       ],
       "traditionalTag": "Inefficient and error-prone",
       "recommended": "Recommended",
-      "syncroTag": "Guaranteed mathematical optimization"
+      "syncroTag": "Mathematical optimization"
     },
     "features": {
       "badge": "Key Capabilities",
       "title": "Everything you need to master academic scheduling",
       "subtitle": "Enterprise-grade scheduling tools designed for school principals and academic directors.",
       "f1Title": "Conflict-Free Algorithmic Engine",
-      "f1Desc": "Processes millions of mathematical combinations to discover the optimal distribution respecting 100% of constraints.",
+      "f1Desc": "Evaluates combinations of teachers, classes, periods and rooms to find a distribution that respects the constraints you define.",
       "f2Title": "Teacher Availability & Rules Management",
       "f2Desc": "Easily configure days off, part-time shifts, maximum consecutive periods, and custom daily limits per educator.",
       "f3Title": "Class, Subject & Room Allocation",
@@ -120,7 +120,7 @@
       "f4Desc": "Generate publication-ready PDF schedules for classes, teachers, and whole-school panoramas, plus editable Excel files.",
       "f5Title": "Teacher Workload & Hours Audit",
       "f5Desc": "Real-time verification of contracted teaching hours versus scheduled assignments to prevent compliance errors.",
-      "f6Title": "100% Cloud-Native & Multilingual",
+      "f6Title": "Cloud-Based & Multilingual",
       "f6Desc": "Access from any modern browser with no local desktop installations. Full native support in English, Spanish, and Portuguese."
     },
     "howItWorks": {
@@ -158,14 +158,15 @@
       "feat6": "Secure cloud access with multi-language UI (EN / ES / PT)",
       "feat7": "Priority email and chat customer support",
       "planTag": "FULL PLAN",
-      "planDesc": "Everything your institution needs to generate timetables without friction."
+      "planDesc": "Everything your institution needs to generate timetables without friction.",
+      "bothPrices": "USD 42 per month or USD 400 per year (equivalent to USD 33 per month)."
     },
     "faq": {
       "badge": "Frequently Asked Questions",
       "title": "Everything you need to know",
       "subtitle": "Clear answers to common questions about our automated school timetable software.",
-      "q1": "How does SyncroTime guarantee zero teacher or room conflicts?",
-      "a1": "SyncroTime incorporates an advanced combinatorial optimization engine. It rigorously validates millions of constraint permutations and will never assign a teacher or classroom to two overlapping activities.",
+      "q1": "How does SyncroTime avoid teacher or room conflicts?",
+      "a1": "The optimization engine treats clashes as mandatory rules: it does not place a teacher in two classes in the same period or double-book rooms. If your constraints allow no solution, they need to be adjusted. Always review the timetable before publishing it.",
       "q2": "Can I configure special constraints for part-time educators?",
       "a2": "Yes. You have full granular control over individual availability, unavailable time slots, maximum consecutive teaching periods, and mandatory lunch or preparation breaks.",
       "q3": "How does the 7-day free trial work?",
@@ -173,18 +174,22 @@
       "q4": "Can I export and print schedules for faculty and students?",
       "a4": "Yes. SyncroTime generates publication-grade PDF documents formatted for printing (by grade, by teacher, and institution-wide master grids) along with fully editable Excel (.xlsx) spreadsheets.",
       "q5": "What types of educational institutions can use SyncroTime?",
-      "a5": "SyncroTime supports primary and secondary schools, high schools, technical colleges, universities, and tutoring centers with custom daily and weekly structures."
+      "a5": "SyncroTime supports primary and secondary schools, high schools, technical colleges, universities, and tutoring centers with custom daily and weekly structures.",
+      "q6": "How much does SyncroTime cost?",
+      "a6": "USD 42 per month or USD 400 per year, with unlimited teachers, subjects, rooms and classes and up to 40 timetable generations per day. You can try it free for 7 days first, no card required.",
+      "q7": "What is the difference between SyncroTime and SyncroEdu?",
+      "a7": "They are two separate BE Academic products. SyncroTime builds timetables for schools and universities in any country. SyncroEdu is for schools in Chile: besides the timetable, it checks Chilean teaching-hour rules and manages teacher substitutions."
     },
     "ctaSection": {
       "title": "Ready to build your master timetable in minutes?",
-      "subtitle": "Join hundreds of academic institutions saving weeks of manual work with SyncroTime.",
+      "subtitle": "Try SyncroTime with your institution's data before you decide.",
       "primaryCta": "Start 7-Day Free Trial",
       "secondaryCta": "Sign In",
       "note": "Quick 5-minute setup • No credit card required • Priority support",
-      "badge": "100% risk-free trial"
+      "badge": "No-card trial"
     },
     "footer": {
-      "description": "Leading SaaS platform for automated, conflict-free school and university timetable generation powered by mathematical optimization algorithms.",
+      "description": "SaaS platform for automated school and university timetable generation using mathematical optimization.",
       "navTitle": "Navigation",
       "legalTitle": "Legal",
       "terms": "Terms of Service",

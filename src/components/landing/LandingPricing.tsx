@@ -114,6 +114,7 @@ export function LandingPricing({ locale }: LandingPricingProps) {
                   ? t("annualEquivalent")
                   : t("monthlyEquivalent")}
               </p>
+              <p className="text-xs text-[#515154] dark:text-[#A1A1A6] mt-1">{t("bothPrices")}</p>
             </div>
 
             {/* CTA Button */}
