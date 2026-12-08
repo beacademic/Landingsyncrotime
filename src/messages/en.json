@@ -119,7 +119,7 @@
       "f4Title": "Official PDF & Excel Exporting",
       "f4Desc": "Generate publication-ready PDF schedules for classes, teachers, and whole-school panoramas, plus editable Excel files.",
       "f5Title": "Teacher Workload & Hours Audit",
-      "f5Desc": "Real-time verification of contracted teaching hours versus scheduled assignments to prevent compliance errors.",
+      "f5Desc": "Real-time verification of contracted teaching hours versus scheduled assignments to spot overloads.",
       "f6Title": "Cloud-Based & Multilingual",
       "f6Desc": "Access from any modern browser with no local desktop installations. Full native support in English, Spanish, and Portuguese."
     },
@@ -178,7 +178,7 @@
       "q6": "How much does SyncroTime cost?",
       "a6": "USD 42 per month or USD 400 per year, with unlimited teachers, subjects, rooms and classes and up to 40 timetable generations per day. You can try it free for 7 days first, no card required.",
       "q7": "What is the difference between SyncroTime and SyncroEdu?",
-      "a7": "They are two separate BE Academic products. SyncroTime builds timetables for schools and universities in any country. SyncroEdu is for schools in Chile: besides the timetable, it checks Chilean teaching-hour rules and manages teacher substitutions."
+      "a7": "They are two separate BE Academic products. SyncroTime builds timetables for schools and universities in any country; it does not calculate Chilean teaching and non-teaching hours. SyncroEdu does, for schools in Chile: besides the timetable, it checks Chilean teaching-hour rules and manages teacher substitutions."
     },
     "ctaSection": {
       "title": "Ready to build your master timetable in minutes?",

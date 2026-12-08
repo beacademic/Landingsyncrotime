@@ -178,7 +178,7 @@
       "q6": "Quanto custa o SyncroTime?",
       "a6": "USD 42 por mês ou USD 400 por ano, com professores, disciplinas, salas e turmas ilimitados e até 40 gerações de horários por dia. Antes, você pode testar 7 dias grátis, sem cartão.",
       "q7": "Qual é a diferença entre SyncroTime e SyncroEdu?",
-      "a7": "São dois produtos distintos da BE Academic. O SyncroTime gera horários para escolas e universidades de qualquer país. O SyncroEdu é para escolas do Chile: além do horário, verifica as regras chilenas de carga docente e gerencia substituições."
+      "a7": "São dois produtos distintos da BE Academic. O SyncroTime gera horários para escolas e universidades de qualquer país; não calcula as horas letivas e não letivas do Chile. Isso é feito pelo SyncroEdu, para escolas chilenas: além do horário, verifica as regras chilenas de carga docente e gerencia substituições."
     },
     "ctaSection": {
       "title": "Pronto para gerar sua grade horária em minutos?",

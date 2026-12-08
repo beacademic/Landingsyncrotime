@@ -66,7 +66,7 @@ export function LandingFooter({ locale }: LandingFooterProps) {
             {/* SyncroEdu es la oferta de BE Academic para colegios de Chile; solo en español. */}
             {locale === "es" && (
               <p className="text-xs sm:text-sm text-[#6E6E73] dark:text-[#A1A1A6] max-w-md leading-relaxed">
-                ¿Colegio en Chile? Para validar la regla 65/35 y las horas PIE, conoce{" "}
+                ¿Colegio en Chile? Para validar la regla 65/35 y las horas PIE, conozca{" "}
                 <a href="https://beacademics.com/syncroedu/" className="font-semibold text-[#0066CC] dark:text-[#52A6FF] underline underline-offset-2">
                   SyncroEdu
                 </a>
