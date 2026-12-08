@@ -36,7 +36,7 @@ export async function generateMetadata({
     return {
       title: article.title,
       description: article.description,
-      alternates: { canonical: url },
+      alternates: { canonical: url, languages: article.languages },
       openGraph: { title: article.title, description: article.description, url, siteName: "SyncroTime", locale: article.locale === "pt" ? "pt_BR" : "es_ES", type: "article", images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630 }] },
     };
   }

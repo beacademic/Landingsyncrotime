@@ -10,10 +10,15 @@ export const ASC_ALTERNATIVE: Article = {
   title: "aSc Horarios: qué es, precio y alternativas",
   description:
     "Qué es aSc Horarios, si es gratis, cuánto cuesta, si funciona en Mac y cómo se compara con SyncroTime, una alternativa en línea con precio publicado.",
+  languages: {
+    "es-CL": "https://beacademics.com/recursos/syncroedu-y-asc-horarios/",
+    es: "https://syncrotime.com/es/alternativa-asc-horarios/",
+    "x-default": "https://syncrotime.com/es/alternativa-asc-horarios/",
+  },
   navLabel: "Alternativa a aSc Horarios",
   h1: "aSc Horarios: qué es, precio y una alternativa en línea",
   intro:
-    "aSc Horarios (aSc TimeTables) es un programa de la empresa eslovaca Applied Software Consultants que genera horarios escolares de forma automática. SyncroTime es una alternativa en línea, con precio publicado y prueba de 7 días. Aquí comparamos ambos.",
+    "aSc Horarios (aSc TimeTables) es un programa de la empresa eslovaca Applied Software Consultants que genera horarios escolares de forma automática. SyncroTime es una alternativa en línea, con precio publicado y prueba de 7 días, para colegios y universidades de México, Colombia y otros países. Si su colegio está en Chile, revise también SyncroEdu.",
   note: "Esta comparación la publica SyncroTime. Los datos de aSc se revisaron en su sitio el 8 de diciembre de 2026; confirme condiciones y precios con el proveedor. Las marcas pertenecen a sus dueños.",
   table: {
     caption: "Comparación entre SyncroTime y aSc TimeTables",
@@ -47,6 +52,7 @@ export const ASC_ALTERNATIVE: Article = {
     { q: "¿Qué alternativas hay a aSc Horarios?", a: "SyncroTime, si busca un generador en línea para colegios o universidades. SyncroEdu, si es un colegio chileno que además debe revisar la regla 65/35 y las horas PIE. También existen Peñalara GHC, Horaliza y DsHorario, entre otros." },
     { q: "¿SyncroTime importa archivos de aSc Horarios?", a: "No de forma directa. Los datos se cargan a mano o con archivos CSV de docentes, cursos, asignaturas y salas." },
     { q: "¿SyncroTime es gratis?", a: "No. Tiene una prueba de 7 días sin tarjeta de crédito; después cuesta USD 42 al mes o USD 400 al año." },
+    { q: "¿SyncroTime se puede usar en México, Colombia y otros países?", a: "Sí. Funciona desde el navegador, se contrata en línea y se cobra en dólares. No valida la normativa laboral o educativa de cada país." },
     { q: "¿Sirve para colegios en Chile?", a: "Sí. Si además necesita validar la regla 65/35 y las horas PIE, BE Academic ofrece SyncroEdu." },
   ],
   ctaTitle: "Pruébelo con los datos de su colegio",

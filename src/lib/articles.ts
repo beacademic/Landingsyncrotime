@@ -28,6 +28,8 @@ export interface Article {
   ctaText: string;
   ctaTrial: string;
   secondary: { href: string; label: string };
+  /** Versiones por país (hreflang). Cada página enlazada debe declarar las mismas. */
+  languages?: Record<string, string>;
   sources?: { title: string; links: readonly { url: string; label: string }[] };
 }
 
