@@ -7,22 +7,22 @@ import type { Article } from "@/lib/articles";
 export const ASC_ALTERNATIVE: Article = {
   locale: "es",
   slug: "alternativa-asc-horarios",
-  title: "Alternativa a aSc Horarios en línea",
+  title: "aSc Horarios: qué es, precio y alternativas",
   description:
-    "SyncroTime frente a aSc TimeTables: dónde funciona cada uno, cómo se prueba, precio y en qué casos conviene cada programa de horarios escolares.",
+    "Qué es aSc Horarios, si es gratis, cuánto cuesta, si funciona en Mac y cómo se compara con SyncroTime, una alternativa en línea con precio publicado.",
   navLabel: "Alternativa a aSc Horarios",
-  h1: "Alternativa a aSc Horarios: comparación con SyncroTime",
+  h1: "aSc Horarios: qué es, precio y una alternativa en línea",
   intro:
-    "aSc TimeTables (aSc Horarios) y SyncroTime generan horarios escolares de forma automática. Se diferencian sobre todo en dónde funcionan, cómo se prueban, cómo se cobran y qué módulos incluyen.",
-  note: "Esta comparación la publica SyncroTime. Los datos de aSc se revisaron en su sitio el 27 de noviembre de 2026; confirme condiciones y precios con el proveedor. Las marcas pertenecen a sus dueños.",
+    "aSc Horarios (aSc TimeTables) es un programa de la empresa eslovaca Applied Software Consultants que genera horarios escolares de forma automática. SyncroTime es una alternativa en línea, con precio publicado y prueba de 7 días. Aquí comparamos ambos.",
+  note: "Esta comparación la publica SyncroTime. Los datos de aSc se revisaron en su sitio el 8 de diciembre de 2026; confirme condiciones y precios con el proveedor. Las marcas pertenecen a sus dueños.",
   table: {
     caption: "Comparación entre SyncroTime y aSc TimeTables",
     head: ["Aspecto", "SyncroTime", "aSc TimeTables"],
     rows: [
-      ["Dónde funciona", "En la nube, desde el navegador", "En línea o programa para Windows que funciona sin internet"],
+      ["Dónde funciona", "En la nube, desde el navegador", "En línea (Mac, Windows, Linux y ChromiumOS) o programa para Windows que funciona sin internet"],
       ["Generación automática", "Sí", "Sí"],
-      ["Prueba", "7 días, sin tarjeta, con exportación a Excel y a PDF con sello de agua", "Prueba sin la función de exportar y con marca de agua en las impresiones"],
-      ["Precio", "USD 42 al mes o USD 400 al año", "A pedido"],
+      ["Prueba", "7 días, sin tarjeta, con exportación a Excel y a PDF con sello de agua", "Prueba sin límite de tiempo, sin la función de exportar y con marca de agua en las impresiones"],
+      ["Precio", "USD 42 al mes o USD 400 al año", "No publicado en su sitio"],
       ["Sustituciones", "No incluye un módulo de sustituciones", "Incluye módulo de sustituciones"],
       ["Aplicación móvil", "No tiene aplicación propia", "Tiene aplicación móvil"],
     ],
@@ -40,6 +40,11 @@ export const ASC_ALTERNATIVE: Article = {
   ],
   faqTitle: "Preguntas frecuentes",
   faqs: [
+    { q: "¿aSc Horarios es gratis?", a: "Tiene una prueba gratuita sin límite de tiempo, que no permite exportar y pone marca de agua en las impresiones. Para usarlo sin esas restricciones hay que comprar la licencia." },
+    { q: "¿Cuánto cuesta aSc Horarios?", a: "Su sitio no publicaba precios al 8 de diciembre de 2026; hay que consultarlos con el proveedor. SyncroTime cuesta USD 42 al mes o USD 400 al año." },
+    { q: "¿aSc Horarios funciona en Mac?", a: "Sí, en su versión en línea. El programa que se instala es solo para Windows. SyncroTime también funciona en Mac, desde el navegador." },
+    { q: "¿Conviene descargar aSc Horarios full o con crack?", a: "No. Es una copia sin licencia y puede traer programas maliciosos que expongan los datos de su colegio. Use la prueba oficial de aSc o la prueba de 7 días de SyncroTime." },
+    { q: "¿Qué alternativas hay a aSc Horarios?", a: "SyncroTime, si busca un generador en línea para colegios o universidades. SyncroEdu, si es un colegio chileno que además debe revisar la regla 65/35 y las horas PIE. También existen Peñalara GHC, Horaliza y DsHorario, entre otros." },
     { q: "¿SyncroTime importa archivos de aSc Horarios?", a: "No de forma directa. Los datos se cargan a mano o con archivos CSV de docentes, cursos, asignaturas y salas." },
     { q: "¿SyncroTime es gratis?", a: "No. Tiene una prueba de 7 días sin tarjeta de crédito; después cuesta USD 42 al mes o USD 400 al año." },
     { q: "¿Sirve para colegios en Chile?", a: "Sí. Si además necesita validar la regla 65/35 y las horas PIE, BE Academic ofrece SyncroEdu." },
@@ -48,5 +53,5 @@ export const ASC_ALTERNATIVE: Article = {
   ctaText: "Cargue sus docentes, cursos, asignaturas y salas, genere el horario y expórtelo durante la prueba.",
   ctaTrial: "Probar gratis 7 días",
   secondary: { href: "/es/como-hacer-un-horario-escolar/", label: "Guía para hacer horarios" },
-  sources: { title: "Fuente", links: [{ url: "https://www.asctimetables.com/", label: "Sitio de aSc TimeTables" }] },
+  sources: { title: "Fuentes y más información", links: [{ url: "https://www.asctimetables.com/", label: "Sitio de aSc TimeTables" }, { url: "https://www.asctimetables.com/a/prices", label: "Prueba y precios de aSc TimeTables" }, { url: "https://beacademics.com/recursos/syncroedu-y-asc-horarios/", label: "SyncroEdu y aSc Horarios, para colegios en Chile" }] },
 };
