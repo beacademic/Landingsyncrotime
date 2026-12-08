@@ -145,7 +145,7 @@ const refundsEs: LegalDoc = {
     {
       title: "1. Periodo de prueba gratuito",
       blocks: [
-        { p: "Ofrecemos una prueba completa de siete (7) días, sin costo y sin ingresar medios de pago, para que la institución compruebe que los horarios generados le sirven antes de pagar." },
+        { p: "Ofrecemos una prueba gratuita de siete (7) días, sin costo y sin ingresar medios de pago, para que la institución compruebe que los horarios generados le sirven antes de pagar." },
       ],
     },
     {
@@ -287,7 +287,7 @@ const refundsEn: LegalDoc = {
     {
       title: "1. Free trial",
       blocks: [
-        { p: "We offer a full seven (7) day trial, free of charge and with no payment method required, so the institution can check that the generated timetables work for it before paying." },
+        { p: "We offer a seven (7) day trial, free of charge and with no payment method required, so the institution can check that the generated timetables work for it before paying." },
       ],
     },
     {
@@ -429,7 +429,7 @@ const refundsPt: LegalDoc = {
     {
       title: "1. Período de teste gratuito",
       blocks: [
-        { p: "Oferecemos um teste completo de sete (7) dias, gratuito e sem exigir meio de pagamento, para que a instituição confirme que os horários gerados lhe servem antes de pagar." },
+        { p: "Oferecemos um teste de sete (7) dias, gratuito e sem exigir meio de pagamento, para que a instituição confirme que os horários gerados lhe servem antes de pagar." },
       ],
     },
     {

@@ -59,10 +59,10 @@ export function JsonLd({ locale, baseUrl, faqList }: JsonLdProps) {
         priceCurrency: "USD",
         description:
           locale === "es"
-            ? "Prueba completa de 7 días, sin restricciones"
+            ? "Prueba de 7 días sin tarjeta; los PDF llevan sello de agua"
             : locale === "pt"
-            ? "Teste completo de 7 dias, sem restrições"
-            : "7-Day Full Free Trial without restrictions",
+            ? "Teste de 7 dias sem cartão; os PDF levam marca d'água"
+            : "7-day free trial, no card; PDFs carry a watermark",
       },
       {
         "@type": "Offer",

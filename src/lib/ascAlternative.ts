@@ -21,7 +21,7 @@ export const ASC_ALTERNATIVE: Article = {
     rows: [
       ["Dónde funciona", "En la nube, desde el navegador", "En línea o programa para Windows que funciona sin internet"],
       ["Generación automática", "Sí", "Sí"],
-      ["Prueba", "7 días, sin tarjeta, con exportación a PDF y Excel", "Prueba sin la función de exportar y con marca de agua en las impresiones"],
+      ["Prueba", "7 días, sin tarjeta, con exportación a Excel y a PDF con sello de agua", "Prueba sin la función de exportar y con marca de agua en las impresiones"],
       ["Precio", "USD 42 al mes o USD 400 al año", "A pedido"],
       ["Sustituciones", "No incluye un módulo de sustituciones", "Incluye módulo de sustituciones"],
       ["Aplicación móvil", "No tiene aplicación propia", "Tiene aplicación móvil"],
@@ -29,7 +29,7 @@ export const ASC_ALTERNATIVE: Article = {
   },
   steps: [
     { title: "Cuándo conviene aSc TimeTables", text: ["Si necesita trabajar sin internet en un computador con Windows, o quiere gestionar las sustituciones y usar una aplicación móvil dentro del mismo producto."] },
-    { title: "Cuándo conviene SyncroTime", text: ["Si prefiere trabajar desde el navegador sin instalar nada, conocer el precio antes de contactar a un vendedor y probar la exportación completa antes de pagar."] },
+    { title: "Cuándo conviene SyncroTime", text: ["Si prefiere trabajar desde el navegador sin instalar nada, conocer el precio antes de contactar a un vendedor y probar la exportación a PDF y Excel antes de pagar."] },
     {
       title: "Cómo cambiar de programa",
       text: [

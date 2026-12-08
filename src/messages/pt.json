@@ -38,7 +38,7 @@
       "stat3Value": "3",
       "stat3Label": "Idiomas: português, espanhol e inglês",
       "stat4Value": "7 dias",
-      "stat4Label": "Teste grátis completo"
+      "stat4Label": "Teste grátis sem cartão"
     },
     "preview": {
       "badge": "Visualizador em Tempo Real",
@@ -148,7 +148,7 @@
       "annualEquivalent": "$33/mês faturado anualmente ($400 USD/ano)",
       "monthlyEquivalent": "$42 USD faturado mês a mês",
       "cta": "Iniciar Teste Grátis de 7 Dias",
-      "subtext": "7 dias de acesso total • Sem cobrança hoje • Cancele com 1 clique",
+      "subtext": "7 dias de teste grátis • Sem cobrança hoje • Cancele com 1 clique",
       "featuresTitle": "Sua assinatura inclui:",
       "feat1": "Gerações de horários ilimitadas",
       "feat2": "Professores, disciplinas, salas e turmas ilimitados",
@@ -169,7 +169,7 @@
       "q2": "Posso configurar restrições para professores com contratos parciais?",
       "a2": "Sim. Você pode definir os dias e horários em que cada professor está disponível, limitar a quantidade máxima de aulas por dia e evitar tempos vagos excessivos.",
       "q3": "Como funciona o teste gratuito de 7 dias?",
-      "a3": "Ao se cadastrar você ganha 7 dias de acesso irrestrito a todos os recursos. Pode cadastrar sua escola, gerar grades reais e baixar arquivos PDF e Excel sem pagar nada adiantado.",
+      "a3": "Ao se cadastrar você ganha 7 dias grátis, sem informar cartão de crédito. Pode cadastrar sua escola, gerar grades reais e baixar arquivos PDF e Excel. Durante o teste, os PDF levam uma marca d'água, removida ao contratar um plano.",
       "q4": "Posso exportar e imprimir a grade horária gerada?",
       "a4": "Sim. O SyncroTime gera arquivos PDF em alta resolução prontos para impressão (por turma, por professor e visão geral da escola) e planilhas Excel (.xlsx) totalmente editáveis.",
       "q5": "Quais tipos de instituições de ensino podem usar o SyncroTime?",

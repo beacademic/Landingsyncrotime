@@ -38,7 +38,7 @@
       "stat3Value": "3",
       "stat3Label": "Idiomas: español, inglés y portugués",
       "stat4Value": "7 días",
-      "stat4Label": "Prueba gratis completa"
+      "stat4Label": "Prueba gratis sin tarjeta"
     },
     "preview": {
       "badge": "Visualizador en Vivo",
@@ -148,7 +148,7 @@
       "annualEquivalent": "$33/mes facturado anualmente ($400 USD/año)",
       "monthlyEquivalent": "$42 USD facturado mes a mes",
       "cta": "Comenzar Prueba Gratis de 7 Días",
-      "subtext": "7 días de prueba completa • Sin cobros hoy • Cancela con 1 clic",
+      "subtext": "7 días de prueba gratis • Sin cobros hoy • Cancela con 1 clic",
       "featuresTitle": "Tu suscripción incluye:",
       "feat1": "Generaciones de horarios ilimitadas",
       "feat2": "Docentes, asignaturas, salas y cursos ilimitados",
@@ -169,7 +169,7 @@
       "q2": "¿Puedo configurar restricciones especiales para profesores de jornada parcial?",
       "a2": "Sí. Puedes definir con total flexibilidad los días y bloques horarios disponibles de cada docente, limitar la cantidad máxima de horas pedagógicas por día y evitar ventanas excesivas.",
       "q3": "¿Cómo funciona la prueba gratuita de 7 días?",
-      "a3": "Al registrarte obtienes acceso completo sin limitaciones durante 7 días. Puedes crear tus datos, generar horarios reales y exportar documentos PDF y Excel sin necesidad de ingresar tarjeta de crédito de inmediato.",
+      "a3": "Al registrarte tienes 7 días gratis, sin ingresar tarjeta de crédito. Puedes crear tus datos, generar horarios reales y exportar a PDF y Excel. Durante la prueba, los PDF llevan un sello de agua, que se quita al contratar un plan.",
       "q4": "¿Puedo exportar e imprimir los horarios generados?",
       "a4": "Sí. SyncroTime permite exportar en formato PDF de alta resolución (listo para imprimir por curso, por profesor o panorama general) y en formato Excel (.xlsx) totalmente editable.",
       "q5": "¿Qué tipos de centros educativos pueden utilizar SyncroTime?",

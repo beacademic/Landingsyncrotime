@@ -38,7 +38,7 @@
       "stat3Value": "3",
       "stat3Label": "Languages: English, Spanish and Portuguese",
       "stat4Value": "7 days",
-      "stat4Label": "Full free trial"
+      "stat4Label": "Free trial, no card"
     },
     "preview": {
       "badge": "Live Timetable Matrix",
@@ -148,7 +148,7 @@
       "annualEquivalent": "$33/mo billed annually ($400 USD/year)",
       "monthlyEquivalent": "$42 USD billed month-to-month",
       "cta": "Start 7-Day Free Trial",
-      "subtext": "Full 7-day access • No charges today • Cancel in 1 click",
+      "subtext": "7-day free trial • No charges today • Cancel in 1 click",
       "featuresTitle": "Included in your subscription:",
       "feat1": "Unlimited schedule generations",
       "feat2": "Unlimited teachers, subjects, rooms, and classes",
@@ -169,7 +169,7 @@
       "q2": "Can I configure special constraints for part-time educators?",
       "a2": "Yes. You have full granular control over individual availability, unavailable time slots, maximum consecutive teaching periods, and mandatory lunch or preparation breaks.",
       "q3": "How does the 7-day free trial work?",
-      "a3": "When you sign up, you unlock immediate, unrestricted access to every feature for 7 days. You can input your actual school data, generate real timetables, and download PDF/Excel files with no upfront payment.",
+      "a3": "When you sign up, you get 7 days free with no credit card. You can input your actual school data, generate real timetables, and download PDF/Excel files. During the trial, PDFs carry a watermark, which is removed once you purchase a plan.",
       "q4": "Can I export and print schedules for faculty and students?",
       "a4": "Yes. SyncroTime generates publication-grade PDF documents formatted for printing (by grade, by teacher, and institution-wide master grids) along with fully editable Excel (.xlsx) spreadsheets.",
       "q5": "What types of educational institutions can use SyncroTime?",
